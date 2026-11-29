@@ -1,0 +1,76 @@
+{
+  "service": {
+    "owner": "core-sre",
+    "release": "10.2.1"
+  },
+  "quota": {
+    "max_workers": 24
+  },
+  "envelope": {
+    "tasks": [
+      {
+        "tid": "TK1",
+        "tier": "batch",
+        "state": "done",
+        "elapsed_s": 21.6,
+        "mem_mb": 1024
+      },
+      {
+        "tid": "TK2",
+        "tier": "archive",
+        "state": "done",
+        "elapsed_s": 33.7,
+        "mem_mb": 1536
+      },
+      {
+        "tid": "TK3",
+        "tier": "fast",
+        "state": "done",
+        "elapsed_s": 45.8,
+        "mem_mb": 2048
+      },
+      {
+        "tid": "TK4",
+        "tier": "batch",
+        "state": "failed",
+        "elapsed_s": 57.9,
+        "mem_mb": 512
+      },
+      {
+        "tid": "TK5",
+        "tier": "archive",
+        "state": "done",
+        "elapsed_s": 70.0,
+        "mem_mb": 1024
+      },
+      {
+        "tid": "TK6",
+        "tier": "fast",
+        "state": "done",
+        "elapsed_s": 82.1,
+        "mem_mb": 1536
+      },
+      {
+        "tid": "TK7",
+        "tier": "batch",
+        "state": "done",
+        "elapsed_s": 94.2,
+        "mem_mb": 2048
+      },
+      {
+        "tid": "TK8",
+        "tier": "archive",
+        "state": "failed",
+        "elapsed_s": 106.3,
+        "mem_mb": 512
+      },
+      {
+        "tid": "TK9",
+        "tier": "fast",
+        "state": "done",
+        "elapsed_s": 118.4,
+        "mem_mb": 1024
+      }
+    ]
+  }
+}

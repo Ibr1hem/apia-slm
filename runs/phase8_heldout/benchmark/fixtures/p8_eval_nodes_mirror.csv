@@ -1,0 +1,10 @@
+node_id,rack_grp,mode,ping_ms,load_pct
+NM1,edge,online,17.3,23.7
+NM2,gpu,online,28.3,29.4
+NM3,core,online,37.6,35.1
+NM4,edge,standby,46.8,40.8
+NM5,gpu,online,56.0,46.5
+NM6,core,online,65.8,52.2
+NM7,edge,online,74.1,57.9
+NM8,gpu,standby,83.8,63.6
+NM9,core,online,91.9,69.3

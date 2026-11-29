@@ -1,0 +1,6 @@
+INFO: boot ok
+WARN: queue high
+warn: cache miss
+ERROR: socket timeout
+ALERT: disk 90%
+INFO: health pass

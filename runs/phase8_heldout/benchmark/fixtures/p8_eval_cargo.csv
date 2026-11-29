@@ -1,0 +1,13 @@
+crate,port,vessel,status,mass_kg,tariff_eur
+C1,hamburg,rail,cleared,17,93.5
+C2,rotterdam,air,cleared,24,122.0
+C3,gdansk,sea,cleared,31,150.5
+C4,oslo,rail,held,38,179.0
+C5,hamburg,air,cleared,45,207.5
+C6,rotterdam,sea,cleared,52,236.0
+C7,gdansk,rail,cleared,59,264.5
+C8,oslo,air,held,66,293.0
+C9,hamburg,sea,cleared,73,321.5
+C10,rotterdam,rail,cleared,80,350.0
+C11,gdansk,air,cleared,87,378.5
+C12,oslo,sea,held,94,407.0

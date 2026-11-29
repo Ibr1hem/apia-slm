@@ -19,12 +19,14 @@ figures/
 results/
 
 # Local experimental outputs, databases, and large generated artifacts
-runs/
+runs/*
+!runs/phase8_heldout/
+!runs/phase9_package/
+!runs/phase8_heldout/benchmark/*.jsonl
 *.sqlite
 *.sqlite-wal
 *.sqlite-shm
 *.db
-*.jsonl
 *.log
 
 # Model blobs / sensitive / OS junk

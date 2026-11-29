@@ -1,0 +1,72 @@
+[
+  {
+    "slug": "lfm3_1.7b",
+    "model_tag": "lfm3:1.7b-q4_K_M",
+    "attempted": 48,
+    "oracle_correct": 5,
+    "skills_admitted": 4,
+    "skills_rejected": 15,
+    "skill_duplicates": 0,
+    "families_covered": 4,
+    "combined_tokens": 149863,
+    "gross_gpu_energy_j": 10628.792,
+    "b6_derivation_emb_tokens": 106,
+    "frozen_snapshot_sha256": "4b20ee1093ea10e2a5e52e0d19e06dfde74164a1f4831ec6587021d3edab5ef8"
+  },
+  {
+    "slug": "qwen3.5_2b",
+    "model_tag": "qwen3.5:2b-q4_K_M",
+    "attempted": 48,
+    "oracle_correct": 14,
+    "skills_admitted": 6,
+    "skills_rejected": 21,
+    "skill_duplicates": 1,
+    "families_covered": 4,
+    "combined_tokens": 130488,
+    "gross_gpu_energy_j": 9485.361,
+    "b6_derivation_emb_tokens": 136,
+    "frozen_snapshot_sha256": "22b49bf403de702ab06bf62dbc0689f7e0848389832ca6237b287368e8be0f1c"
+  },
+  {
+    "slug": "granite4.2_3b",
+    "model_tag": "granite4.2:3b-q4_K_M",
+    "attempted": 48,
+    "oracle_correct": 10,
+    "skills_admitted": 8,
+    "skills_rejected": 21,
+    "skill_duplicates": 0,
+    "families_covered": 4,
+    "combined_tokens": 129938,
+    "gross_gpu_energy_j": 11208.994,
+    "b6_derivation_emb_tokens": 218,
+    "frozen_snapshot_sha256": "6c48ec394f011a8eb756850d5f37cf0a9944fc038dbd281a9cf957fb6c8f4d6f"
+  },
+  {
+    "slug": "qwen3.5_4b",
+    "model_tag": "qwen3.5:4b-q4_K_M",
+    "attempted": 48,
+    "oracle_correct": 37,
+    "skills_admitted": 30,
+    "skills_rejected": 5,
+    "skill_duplicates": 3,
+    "families_covered": 14,
+    "combined_tokens": 95483,
+    "gross_gpu_energy_j": 11216.694,
+    "b6_derivation_emb_tokens": 735,
+    "frozen_snapshot_sha256": "01e2cfdbae8c20070e378e9edfc69ede88b7715efb4f77246b25a6efa5dca2a3"
+  },
+  {
+    "slug": "qwen3.5_9b",
+    "model_tag": "qwen3.5:9b-q4_K_M",
+    "attempted": 48,
+    "oracle_correct": 46,
+    "skills_admitted": 39,
+    "skills_rejected": 4,
+    "skill_duplicates": 3,
+    "families_covered": 19,
+    "combined_tokens": 87744,
+    "gross_gpu_energy_j": 20970.931,
+    "b6_derivation_emb_tokens": 1030,
+    "frozen_snapshot_sha256": "0e58f8180fb81c8df1f4046b9b19595511fdc1da3b02fae4ce046ba31f880c11"
+  }
+]

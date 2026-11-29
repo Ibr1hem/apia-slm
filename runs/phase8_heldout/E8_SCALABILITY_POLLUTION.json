@@ -1,0 +1,38 @@
+{
+  "scalability": [
+    {
+      "total_skills": 30,
+      "distractors": 0,
+      "db_bytes": 180224,
+      "avg_ms_per_task": 7.7,
+      "distractor_selections": 0
+    },
+    {
+      "total_skills": 80,
+      "distractors": 50,
+      "db_bytes": 471040,
+      "avg_ms_per_task": 11.89,
+      "distractor_selections": 6
+    },
+    {
+      "total_skills": 180,
+      "distractors": 150,
+      "db_bytes": 1064960,
+      "avg_ms_per_task": 23.13,
+      "distractor_selections": 6
+    },
+    {
+      "total_skills": 380,
+      "distractors": 350,
+      "db_bytes": 2220032,
+      "avg_ms_per_task": 44.79,
+      "distractor_selections": 6
+    }
+  ],
+  "pollution": {
+    "tested": 3,
+    "admission_rejected": 3,
+    "runtime_caught": true,
+    "quarantined": true
+  }
+}

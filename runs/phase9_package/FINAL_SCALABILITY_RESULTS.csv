@@ -1,0 +1,5 @@
+total_skills,distractors,db_bytes,avg_ms_per_task,distractor_selections,pollution_tested,pollution_admission_rejected,pollution_runtime_caught,pollution_quarantined
+30,0,180224,7.7,0,3,3,True,True
+80,50,471040,11.89,6,3,3,True,True
+180,150,1064960,23.13,6,3,3,True,True
+380,350,2220032,44.79,6,3,3,True,True

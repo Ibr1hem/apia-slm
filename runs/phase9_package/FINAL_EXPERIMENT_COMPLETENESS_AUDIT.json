@@ -1,0 +1,210 @@
+{
+  "phase7_planned_matrix": [
+    {
+      "group": "E1",
+      "experiment_id": "e1_native_5model",
+      "models": "lfm3:1.7b;qwen3.5:2b;granite4.2:3b;qwen3.5:4b;qwen3.5:9b",
+      "baselines": "B1_FRESH;B6_HYBRID",
+      "unique_tasks": "600",
+      "acq_attempts": "240",
+      "eval_attempts": "6000",
+      "reps": "1",
+      "warmups": "10",
+      "energy_blocks": "50",
+      "total_scheduled_attempts": "6250",
+      "notes": "5 models x 48 acq + 5 models x 2 baselines x 600 eval (5 blocks of 120/run)"
+    },
+    {
+      "group": "E2",
+      "experiment_id": "e2_broader_3model",
+      "models": "qwen3.5:2b;qwen3.5:4b;qwen3.5:9b",
+      "baselines": "B0(once);B2_FALLBACK;B3_FALLBACK;B4_RAG;B5_STRUCTURAL;B2_STRICT(diag)",
+      "unique_tasks": "600",
+      "acq_attempts": "0",
+      "eval_attempts": "7800",
+      "reps": "1",
+      "warmups": "12",
+      "energy_blocks": "65",
+      "total_scheduled_attempts": "7812",
+      "notes": "B0 run once (600) + 3 models x 4 baselines x 600 (reuses E1 B1/B6 + acq)"
+    },
+    {
+      "group": "E3",
+      "experiment_id": "e3_shared_memory",
+      "models": "lfm3:1.7b;qwen3.5:2b;granite4.2:3b",
+      "baselines": "B6_DET;B6_SLM;B6_HYBRID",
+      "unique_tasks": "600",
+      "acq_attempts": "0",
+      "eval_attempts": "5400",
+      "reps": "1",
+      "warmups": "9",
+      "energy_blocks": "45",
+      "total_scheduled_attempts": "5409",
+      "notes": "Shared Qwen 4B bank (reuses E1 native B1/B6)"
+    },
+    {
+      "group": "E4",
+      "experiment_id": "e4_resource_eval",
+      "models": "all_e1_e2_e3",
+      "baselines": "all",
+      "unique_tasks": "600",
+      "acq_attempts": "0",
+      "eval_attempts": "0",
+      "reps": "1",
+      "warmups": "0",
+      "energy_blocks": "0",
+      "total_scheduled_attempts": "0",
+      "notes": "Co-collected 100ms CPU/RAM/VRAM/GPU energy telemetry across E1-E3"
+    },
+    {
+      "group": "E5",
+      "experiment_id": "e5_online_recurrence",
+      "models": "qwen3.5:4b",
+      "baselines": "B1_FRESH;B6_HYBRID",
+      "unique_tasks": "100",
+      "acq_attempts": "0",
+      "eval_attempts": "1000",
+      "reps": "2",
+      "warmups": "2",
+      "energy_blocks": "20",
+      "total_scheduled_attempts": "1002",
+      "notes": "5 recurrence levels (0/25/50/75/100%) x 20 tasks x 2 reps x 2 baselines x 2 orderings"
+    },
+    {
+      "group": "E6",
+      "experiment_id": "e6_controlled_ablations",
+      "models": "qwen3.5:4b",
+      "baselines": "B6_HYBRID + 6 single-component switches",
+      "unique_tasks": "120",
+      "acq_attempts": "0",
+      "eval_attempts": "840",
+      "reps": "1",
+      "warmups": "7",
+      "energy_blocks": "7",
+      "total_scheduled_attempts": "847",
+      "notes": "Matched 120-task representative subset x 7 variants"
+    },
+    {
+      "group": "E7",
+      "experiment_id": "e7_cpu_only",
+      "models": "lfm3:1.7b;qwen3.5:2b",
+      "baselines": "B1_FRESH;B6_HYBRID",
+      "unique_tasks": "30",
+      "acq_attempts": "0",
+      "eval_attempts": "120",
+      "reps": "1",
+      "warmups": "4",
+      "energy_blocks": "4",
+      "total_scheduled_attempts": "124",
+      "notes": "num_gpu=0 verified CPU placement (30-task subset x 2 models x 2 baselines)"
+    },
+    {
+      "group": "E8",
+      "experiment_id": "e8_scalability_pollution",
+      "models": "qwen3.5:4b",
+      "baselines": "HierarchicalRetriever + SkillVerifier",
+      "unique_tasks": "48",
+      "acq_attempts": "0",
+      "eval_attempts": "192",
+      "reps": "1",
+      "warmups": "0",
+      "energy_blocks": "0",
+      "total_scheduled_attempts": "192",
+      "notes": "4 bank sizes (25/75/175/375) x 48 probes + isolated pollution/quarantine tests"
+    }
+  ],
+  "executed_manifest_runs_total": 89,
+  "executed_manifest_completed_attempts": 24560,
+  "group_breakdown": {
+    "e1_runs": {
+      "runs": 10,
+      "completed_runs": 10,
+      "scheduled_attempts": 6000,
+      "completed_attempts": 6000,
+      "pending_attempts": 0,
+      "revisions": {
+        "7ed66f8": 10
+      }
+    },
+    "e2_runs": {
+      "runs": 16,
+      "completed_runs": 16,
+      "scheduled_attempts": 9600,
+      "completed_attempts": 9600,
+      "pending_attempts": 0,
+      "revisions": {
+        "7ed66f8": 16
+      }
+    },
+    "e3_runs": {
+      "runs": 12,
+      "completed_runs": 12,
+      "scheduled_attempts": 7200,
+      "completed_attempts": 7200,
+      "pending_attempts": 0,
+      "revisions": {
+        "7ed66f8": 12
+      }
+    },
+    "e5_runs": {
+      "runs": 40,
+      "completed_runs": 40,
+      "scheduled_attempts": 800,
+      "completed_attempts": 800,
+      "pending_attempts": 0,
+      "revisions": {
+        "7ed66f8": 29,
+        "e3085b2": 11
+      }
+    },
+    "e6_runs": {
+      "runs": 7,
+      "completed_runs": 7,
+      "scheduled_attempts": 840,
+      "completed_attempts": 840,
+      "pending_attempts": 0,
+      "revisions": {
+        "e3085b2": 7
+      }
+    },
+    "e7_runs": {
+      "runs": 4,
+      "completed_runs": 4,
+      "scheduled_attempts": 120,
+      "completed_attempts": 120,
+      "pending_attempts": 0,
+      "revisions": {
+        "e3085b2": 4
+      }
+    }
+  },
+  "acquisition_summary": {
+    "models": 5,
+    "total_attempts": 240
+  },
+  "e8_summary": {
+    "scalability_bank_sizes": [
+      30,
+      80,
+      180,
+      380
+    ],
+    "scalability_probe_attempts": 192,
+    "pollution_tests": 3
+  },
+  "summary_22800_vs_21636_reconciliation": {
+    "e1_summary_attempts": 6000,
+    "e2_summary_attempts": 9600,
+    "e3_summary_attempts": 7200,
+    "e1_e2_e3_combined_attempts": 22800,
+    "phase7_matrix_e1_e2_e3_planned": 19200,
+    "explanation": "E1+E2+E3 summaries contain 38 runs x 600 = 22,800 attempts (6,000 E1 + 9,600 E2 + 7,200 E3). Phase 7 matrix planned 19,200 for E1+E2+E3 because E2 listed 7,800 (13x600) instead of 16 runs (B0 + 3 models x 5 baselines including b2_strict = 9,600) and E3 listed 5,400 (9x600: B6_DET/SLM/HYBRID) instead of 12 runs (adding 3 shared b4_rag runs = 7,200). Meanwhile Phase 7 matrix E5 planned 1,000 eval attempts vs 800 actual (5 recurrence levels x 20 tasks x 2 orderings x 2 reps x 2 baselines = 800)."
+  },
+  "missing_or_divergent_planned_items": [
+    "E3 shared-memory B5_STRUCTURAL baseline not executed (shared B4_RAG was executed instead).",
+    "Matched native B6_DET and B6_SLM baselines for lfm3:1.7b, qwen3.5:2b, granite4.2:3b were not executed in E1/E2 (only B6_HYBRID native was run for all 5 models).",
+    "E5 executed 800 eval attempts (40 runs x 20 tasks) vs 1,000 listed in Phase 7 matrix; 29/40 E5 runs completed under 7ed66f8 before the save_skill fix (e3085b2), and the remaining 11 runs completed under e3085b2 after clearing crashed p8_e5_rec75_rev_r1_b6.",
+    "E8 bank sizes were 30/80/180/380 (30 native + 0/50/150/350 distractors) vs 25/75/175/375 in Phase 7 matrix.",
+    "E7 CPU runs placed LMs on CPU (size_vram_bytes=0) while embeddinggemma-2:270m remained GPU-resident (380,496,772 bytes VRAM)."
+  ]
+}

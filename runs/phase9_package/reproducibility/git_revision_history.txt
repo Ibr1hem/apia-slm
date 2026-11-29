@@ -1,0 +1,15 @@
+e3085b27a8f735e45854295c62c68461c762250c 2026-11-29 18:49:50 +0300 Fix ProceduralMemoryStore.save_skill version collision on same skill_id
+7ed66f801a1913253468cf3ba1e43f00c5b7ea51 2026-11-29 02:28:21 +0300 Require scheduled_attempts > 0 in _run_or_reuse
+528c50510c08c7d62a379dc35adc47589676abe2 2026-11-29 02:27:50 +0300 Set partition=eval_heldout on all Phase 8 ExperimentConfigs
+f5b3dfc0c6d82d85923d03893bbda98a865bbb06 2026-11-29 02:16:28 +0300 Phase 8: Tier 600 held-out benchmark generator (seed 20261129) and E1-E8 runner
+476bcd0a05b4a6b612623a888597499d13357dce 2026-11-29 02:07:35 +0300 Phase 7 final approval gate: Tier 600 matrix, 5-model power analysis, and verified ablation trace
+ec5085cc4e5e0eb02835fc497b6524eda16cd30b 2026-11-29 01:40:46 +0300 Phase 7: exact cache canonicalization, controlled ablation switches, statistical suite, and frozen protocol deliverables
+229f995ae082a3b34177339d7ec4d973acc9d3a9 2026-11-29 01:21:20 +0300 Update operation_signature instead of signature model in scale_pollute
+03184c69bdc62addbe58657c747739371192a400 2026-11-29 01:21:04 +0300 Use valid SkillIR fields in scale_pollute
+565975909fedea1666a25319b8d945763674228b 2026-11-29 01:19:58 +0300 Pass compat and max_candidates to HierarchicalRetriever in scale_pollute
+918d369ef96c4d1bf95a72ec4c7323b4aefe8f5c 2026-11-29 01:19:12 +0300 Use ProceduralMemoryStore.save_skill and HierarchicalRetriever in scale_pollute
+6656e41d2eb66339cd81da443f8593d46cf64292 2026-11-29 01:14:22 +0300 Use dataclasses.asdict for LoadedModelStatus in stage_cpu
+43209f06a930c57c8c4b05bf2f6d09506f82014f 2026-11-29 01:11:33 +0300 Use prov.get_residency() and latency_ms.e2e.median in cpu and report stages
+9bbc44143497d7ac17a3aa37b021271674bbde9b 2026-11-29 01:07:12 +0300 Include embeddings and sha256 in unverified ablation snapshot
+21560fd078c160872bad7f7054b2fcfea2634295 2026-11-29 00:57:10 +0300 Fix resources dict keys in phase6_complete online and report stages
+de772db65d20b0a50a3649f871bd5a05b5d23649 2026-11-29 00:55:25 +0300 Copy fixtures into derived online/ablation/cpu benchmark dirs

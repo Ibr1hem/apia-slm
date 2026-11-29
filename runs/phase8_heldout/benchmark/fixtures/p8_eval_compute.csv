@@ -1,0 +1,11 @@
+host,zone,health,latency_ms,power_w
+H1,az2,ok,17.2,152.5
+H2,az3,ok,28.4,190.0
+H3,az1,ok,39.6,227.5
+H4,az2,degraded,50.8,265.0
+H5,az3,ok,62.0,302.5
+H6,az1,ok,73.2,340.0
+H7,az2,ok,84.4,377.5
+H8,az3,degraded,95.6,415.0
+H9,az1,ok,106.8,452.5
+H10,az2,ok,118.0,490.0

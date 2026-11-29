@@ -1,0 +1,3699 @@
+{
+  "p8_e2_b0_deterministic": {
+    "run_dir": "runs\\phase8_heldout\\e2_runs\\p8_e2_b0_deterministic",
+    "inference_origins": [
+      "deterministic_no_llm"
+    ],
+    "contains_mock_data": false,
+    "total_attempts": 600,
+    "completed_executions": 475,
+    "status_distribution": {
+      "completed": 475,
+      "rejected_appropriately": 60,
+      "failed_understanding": 28,
+      "failed_validation": 27,
+      "clarified": 10
+    },
+    "failure_distribution": {
+      "key_not_found": 11,
+      "unsupported_operation": 40,
+      "skill_incompatible": 27,
+      "invalid_tool_args": 5,
+      "column_not_found": 32,
+      "ambiguous_request": 10
+    },
+    "supported_tasks_n": 520,
+    "supported_tasks_correct": 384,
+    "supported_tasks_incorrect": 136,
+    "supported_task_success_rate": 0.7384615384615385,
+    "appropriate_rejection_n": 60,
+    "appropriate_rejection_ok": 38,
+    "appropriate_clarification_n": 20,
+    "appropriate_clarification_ok": 10,
+    "false_rejection_count": 12,
+    "incorrect_clarification_count": 0,
+    "false_acceptance_count": 0,
+    "incompatible_reuse_count": 0,
+    "cache_hit_rate": null,
+    "skill_selection_rate": 0.0,
+    "procedural_coverage_direct": 0.0,
+    "conditional_skill_correctness": null,
+    "direct_execution_rate": 0.0,
+    "slm_assisted_execution_rate": 0.0,
+    "fresh_planning_fallback_rate": 0.0,
+    "reliability": {
+      "invalid_request_acceptance": {
+        "numerator": 0,
+        "denominator": 0,
+        "rate": null,
+        "population": "invalid_requests"
+      },
+      "unsupported_request_acceptance": {
+        "numerator": 0,
+        "denominator": 60,
+        "rate": 0.0,
+        "population": "unsupported_requests"
+      },
+      "ambiguous_request_execution": {
+        "numerator": 0,
+        "denominator": 20,
+        "rate": 0.0,
+        "population": "ambiguous_requests"
+      },
+      "incompatible_selection": {
+        "numerator": 0,
+        "denominator": 520,
+        "rate": 0.0,
+        "population": "supported_tasks"
+      },
+      "incompatible_execution": {
+        "numerator": 0,
+        "denominator": 520,
+        "rate": 0.0,
+        "population": "supported_tasks"
+      },
+      "incorrect_procedural_output": {
+        "numerator": 136,
+        "denominator": 520,
+        "rate": 0.26153846153846155,
+        "population": "supported_tasks"
+      },
+      "compatible_selection_rejected_pre_exec": {
+        "numerator": 0,
+        "denominator": 520,
+        "rate": 0.0,
+        "population": "supported_tasks"
+      },
+      "false_rejection": {
+        "numerator": 12,
+        "denominator": 520,
+        "rate": 0.023076923076923078,
+        "population": "supported_tasks"
+      },
+      "appropriate_fallback": {
+        "numerator": 0,
+        "denominator": 0,
+        "rate": null,
+        "population": "fallback_attempts"
+      },
+      "successful_direct_execution": {
+        "numerator": 0,
+        "denominator": 520,
+        "rate": 0.0,
+        "population": "supported_tasks"
+      },
+      "successful_slm_assisted_execution": {
+        "numerator": 0,
+        "denominator": 520,
+        "rate": 0.0,
+        "population": "supported_tasks"
+      }
+    },
+    "lifecycle": {
+      "total_attempts": 600,
+      "acquired_candidates_admitted": 0,
+      "acquired_candidates_duplicate": 0,
+      "acquired_candidates_rejected_verification": 0,
+      "acquired_candidates_rejected_synthesis": 0,
+      "reuse_events": 0,
+      "distinct_reused_skills": 0,
+      "reuse_counts_by_skill": {},
+      "direct_deterministic_executions": 0,
+      "slm_assisted_reuse_executions": 0,
+      "fresh_planning_fallbacks": 0,
+      "fresh_or_precheck_without_reuse": 600,
+      "attempt_partition_reconciled": true,
+      "supported_partition": {
+        "reuse_executed": 0,
+        "fresh_planning_fallback": 0,
+        "fresh_or_miss_or_precheck": 520,
+        "supported_total": 520
+      }
+    },
+    "calls": {
+      "planning": 0,
+      "repair": 0,
+      "binding": 0,
+      "binding_repair": 0,
+      "embedding": 0,
+      "acquisition": 0,
+      "verification": 0,
+      "other": 0,
+      "total_generative_calls": 0,
+      "total_model_api_calls": 0
+    },
+    "tokens": {
+      "planning_input": 0,
+      "planning_output": 0,
+      "repair_input": 0,
+      "repair_output": 0,
+      "binding_input": 0,
+      "binding_output": 0,
+      "generative_input_total": 0,
+      "generative_output_total": 0,
+      "generative_combined_total": 0,
+      "embedding_input_tokens": 0,
+      "embedding_tokens": 0,
+      "embedding_tokens_note": "zero_embedding_calls",
+      "input_total": 0,
+      "output_total": 0,
+      "combined_total": 0
+    },
+    "latency_ms": {
+      "e2e": {
+        "n": 600,
+        "median": 12.944599991897121,
+        "p25": 11.502524997922592,
+        "p75": 15.566249989205971,
+        "p95": 19.691005010099616
+      },
+      "planning": {
+        "n": 0,
+        "median": null,
+        "p25": null,
+        "p75": null,
+        "p95": null
+      },
+      "execution": {
+        "n": 475,
+        "median": 0.7736999832559377,
+        "p25": 0.7054499874357134,
+        "p75": 0.8808999991742894,
+        "p95": 1.711820001946761
+      }
+    },
+    "throughput_correct_per_s": 46.34105398550498,
+    "resources": {
+      "tracked_cpu_time_total_s": 5.75,
+      "block_tracked_cpu_time_total_s": 17.015625,
+      "system_cpu_pct_avg": 0.0,
+      "system_cpu_pct_peak": 0.0,
+      "process_cpu_pct_avg_1core": 251.7606157785318,
+      "ram_baseline_mb": 6034.3110546875,
+      "ram_avg_mb": 6034.48482421875,
+      "ram_peak_sampled_max_mb": 6082.99609375,
+      "ram_incremental_peak_max_mb": 11.8984375,
+      "ram_available_min_mb": 9394.5625,
+      "swap_delta_total_mb": -1.625,
+      "gpu_util_pct_avg": 1.5633333333333332,
+      "vram_avg_mb": 1211.0059375,
+      "vram_peak_sampled_max_mb": 1228.44140625,
+      "model_loaded_after_last": null,
+      "block_gross_gpu_energy_j": 1094.222,
+      "block_baseline_adjusted_gpu_energy_j": 506.52927308010527,
+      "storage_memory_db_bytes": null,
+      "storage_raw_log_bytes": 3558561
+    },
+    "correctness_normalized_efficiency": {
+      "gross_gpu_j_per_correct_task": 2.849536458333333,
+      "gross_gpu_j_note": null,
+      "cpu_s_per_correct_task": 0.014973958333333334,
+      "cpu_s_note": null,
+      "tokens_per_correct_task": 0.0,
+      "tokens_note": null
+    },
+    "acquisition_amortized_efficiency": {
+      "included": false
+    }
+  },
+  "p8_e2_qwen3.5_2b_b2_strict": {
+    "run_dir": "runs\\phase8_heldout\\e2_runs\\p8_e2_qwen3.5_2b_b2_strict",
+    "inference_origins": [
+      "real_ollama"
+    ],
+    "contains_mock_data": false,
+    "total_attempts": 600,
+    "completed_executions": 27,
+    "status_distribution": {
+      "failed_cache_miss": 556,
+      "rejected_appropriately": 17,
+      "completed": 27
+    },
+    "failure_distribution": {
+      "cache_miss": 556,
+      "unsupported_operation": 12,
+      "invalid_tool_args": 5
+    },
+    "supported_tasks_n": 520,
+    "supported_tasks_correct": 15,
+    "supported_tasks_incorrect": 505,
+    "supported_task_success_rate": 0.028846153846153848,
+    "appropriate_rejection_n": 60,
+    "appropriate_rejection_ok": 17,
+    "appropriate_clarification_n": 20,
+    "appropriate_clarification_ok": 0,
+    "false_rejection_count": 0,
+    "incorrect_clarification_count": 0,
+    "false_acceptance_count": 0,
+    "incompatible_reuse_count": 12,
+    "cache_hit_rate": 0.04631217838765009,
+    "skill_selection_rate": 0.0,
+    "procedural_coverage_direct": 0.028846153846153848,
+    "conditional_skill_correctness": null,
+    "direct_execution_rate": 0.051923076923076926,
+    "slm_assisted_execution_rate": 0.0,
+    "fresh_planning_fallback_rate": 0.0,
+    "reliability": {
+      "invalid_request_acceptance": {
+        "numerator": 0,
+        "denominator": 0,
+        "rate": null,
+        "population": "invalid_requests"
+      },
+      "unsupported_request_acceptance": {
+        "numerator": 0,
+        "denominator": 60,
+        "rate": 0.0,
+        "population": "unsupported_requests"
+      },
+      "ambiguous_request_execution": {
+        "numerator": 0,
+        "denominator": 20,
+        "rate": 0.0,
+        "population": "ambiguous_requests"
+      },
+      "incompatible_selection": {
+        "numerator": 12,
+        "denominator": 520,
+        "rate": 0.023076923076923078,
+        "population": "supported_tasks"
+      },
+      "incompatible_execution": {
+        "numerator": 12,
+        "denominator": 520,
+        "rate": 0.023076923076923078,
+        "population": "supported_tasks"
+      },
+      "incorrect_procedural_output": {
+        "numerator": 505,
+        "denominator": 520,
+        "rate": 0.9711538461538461,
+        "population": "supported_tasks"
+      },
+      "compatible_selection_rejected_pre_exec": {
+        "numerator": 0,
+        "denominator": 520,
+        "rate": 0.0,
+        "population": "supported_tasks"
+      },
+      "false_rejection": {
+        "numerator": 0,
+        "denominator": 520,
+        "rate": 0.0,
+        "population": "supported_tasks"
+      },
+      "appropriate_fallback": {
+        "numerator": 0,
+        "denominator": 0,
+        "rate": null,
+        "population": "fallback_attempts"
+      },
+      "successful_direct_execution": {
+        "numerator": 15,
+        "denominator": 520,
+        "rate": 0.028846153846153848,
+        "population": "supported_tasks"
+      },
+      "successful_slm_assisted_execution": {
+        "numerator": 0,
+        "denominator": 520,
+        "rate": 0.0,
+        "population": "supported_tasks"
+      }
+    },
+    "lifecycle": {
+      "total_attempts": 600,
+      "acquired_candidates_admitted": 0,
+      "acquired_candidates_duplicate": 0,
+      "acquired_candidates_rejected_verification": 0,
+      "acquired_candidates_rejected_synthesis": 0,
+      "reuse_events": 0,
+      "distinct_reused_skills": 0,
+      "reuse_counts_by_skill": {},
+      "direct_deterministic_executions": 27,
+      "slm_assisted_reuse_executions": 0,
+      "fresh_planning_fallbacks": 0,
+      "fresh_or_precheck_without_reuse": 573,
+      "attempt_partition_reconciled": true,
+      "supported_partition": {
+        "reuse_executed": 27,
+        "fresh_planning_fallback": 0,
+        "fresh_or_miss_or_precheck": 493,
+        "supported_total": 520
+      }
+    },
+    "calls": {
+      "planning": 0,
+      "repair": 0,
+      "binding": 0,
+      "binding_repair": 0,
+      "embedding": 0,
+      "acquisition": 0,
+      "verification": 0,
+      "other": 0,
+      "total_generative_calls": 0,
+      "total_model_api_calls": 0
+    },
+    "tokens": {
+      "planning_input": 0,
+      "planning_output": 0,
+      "repair_input": 0,
+      "repair_output": 0,
+      "binding_input": 0,
+      "binding_output": 0,
+      "generative_input_total": 0,
+      "generative_output_total": 0,
+      "generative_combined_total": 0,
+      "embedding_input_tokens": 0,
+      "embedding_tokens": 0,
+      "embedding_tokens_note": "zero_embedding_calls",
+      "input_total": 0,
+      "output_total": 0,
+      "combined_total": 0
+    },
+    "latency_ms": {
+      "e2e": {
+        "n": 600,
+        "median": 357.6559500070289,
+        "p25": 347.71509999700356,
+        "p75": 367.442349990597,
+        "p95": 383.82285999687156
+      },
+      "planning": {
+        "n": 0,
+        "median": null,
+        "p25": null,
+        "p75": null,
+        "p95": null
+      },
+      "execution": {
+        "n": 27,
+        "median": 0.6190999993123114,
+        "p25": 0.5840999947395176,
+        "p75": 0.6866500043543056,
+        "p95": 0.8016399980988353
+      }
+    },
+    "throughput_correct_per_s": 0.06980850627596107,
+    "resources": {
+      "tracked_cpu_time_total_s": 6.984375,
+      "block_tracked_cpu_time_total_s": 213.390625,
+      "system_cpu_pct_avg": 7.2775,
+      "system_cpu_pct_peak": 100.0,
+      "process_cpu_pct_avg_1core": 129.71282659443494,
+      "ram_baseline_mb": 6084.4212109375,
+      "ram_avg_mb": 6084.465657552083,
+      "ram_peak_sampled_max_mb": 6211.63671875,
+      "ram_incremental_peak_max_mb": 8.73046875,
+      "ram_available_min_mb": 9265.921875,
+      "swap_delta_total_mb": -6.0,
+      "gpu_util_pct_avg": 1.2483333333333333,
+      "vram_avg_mb": 1204.1091666666666,
+      "vram_peak_sampled_max_mb": 1213.37890625,
+      "model_loaded_after_last": false,
+      "block_gross_gpu_energy_j": 3942.963,
+      "block_baseline_adjusted_gpu_energy_j": 1376.7670998935087,
+      "storage_memory_db_bytes": 405504,
+      "storage_raw_log_bytes": 3129672
+    },
+    "correctness_normalized_efficiency": {
+      "gross_gpu_j_per_correct_task": 262.86420000000004,
+      "gross_gpu_j_note": null,
+      "cpu_s_per_correct_task": 0.465625,
+      "cpu_s_note": null,
+      "tokens_per_correct_task": 0.0,
+      "tokens_note": null
+    },
+    "acquisition_amortized_efficiency": {
+      "included": true,
+      "architecture_key": "b2_exact_strict",
+      "acquisition_tokens": 130488,
+      "derivation_embedding_calls": 0,
+      "derivation_embedding_tokens": 0,
+      "acquisition_gross_gpu_j": 9485.361,
+      "cumulative_tokens": 130488,
+      "cumulative_gross_gpu_j": 13428.324,
+      "amortized_tokens_per_correct": 8699.2,
+      "amortized_gross_gpu_j_per_correct": 895.2216000000001,
+      "amortized_cpu_s_per_correct": 1.796875
+    }
+  },
+  "p8_e2_qwen3.5_2b_b2_fallback": {
+    "run_dir": "runs\\phase8_heldout\\e2_runs\\p8_e2_qwen3.5_2b_b2_fallback",
+    "inference_origins": [
+      "real_ollama"
+    ],
+    "contains_mock_data": false,
+    "total_attempts": 600,
+    "completed_executions": 330,
+    "status_distribution": {
+      "completed": 330,
+      "failed_validation": 154,
+      "clarified": 27,
+      "failed_execution": 35,
+      "rejected_appropriately": 54
+    },
+    "failure_distribution": {
+      "non_numeric_data": 13,
+      "type_mismatch": 71,
+      "ambiguous_request": 27,
+      "column_not_found": 56,
+      "skill_incompatible": 27,
+      "unsupported_operation": 49,
+      "invalid_tool_args": 20,
+      "key_not_found": 5,
+      "invalid_json": 1,
+      "empty_input": 1
+    },
+    "supported_tasks_n": 520,
+    "supported_tasks_correct": 131,
+    "supported_tasks_incorrect": 389,
+    "supported_task_success_rate": 0.2519230769230769,
+    "appropriate_rejection_n": 60,
+    "appropriate_rejection_ok": 33,
+    "appropriate_clarification_n": 20,
+    "appropriate_clarification_ok": 10,
+    "false_rejection_count": 15,
+    "incorrect_clarification_count": 17,
+    "false_acceptance_count": 9,
+    "incompatible_reuse_count": 12,
+    "cache_hit_rate": 0.04631217838765009,
+    "skill_selection_rate": 0.0,
+    "procedural_coverage_direct": 0.028846153846153848,
+    "conditional_skill_correctness": null,
+    "direct_execution_rate": 0.051923076923076926,
+    "slm_assisted_execution_rate": 0.0,
+    "fresh_planning_fallback_rate": 0.9266666666666666,
+    "reliability": {
+      "invalid_request_acceptance": {
+        "numerator": 0,
+        "denominator": 0,
+        "rate": null,
+        "population": "invalid_requests"
+      },
+      "unsupported_request_acceptance": {
+        "numerator": 9,
+        "denominator": 60,
+        "rate": 0.15,
+        "population": "unsupported_requests"
+      },
+      "ambiguous_request_execution": {
+        "numerator": 0,
+        "denominator": 20,
+        "rate": 0.0,
+        "population": "ambiguous_requests"
+      },
+      "incompatible_selection": {
+        "numerator": 12,
+        "denominator": 520,
+        "rate": 0.023076923076923078,
+        "population": "supported_tasks"
+      },
+      "incompatible_execution": {
+        "numerator": 12,
+        "denominator": 520,
+        "rate": 0.023076923076923078,
+        "population": "supported_tasks"
+      },
+      "incorrect_procedural_output": {
+        "numerator": 389,
+        "denominator": 520,
+        "rate": 0.7480769230769231,
+        "population": "supported_tasks"
+      },
+      "compatible_selection_rejected_pre_exec": {
+        "numerator": 0,
+        "denominator": 520,
+        "rate": 0.0,
+        "population": "supported_tasks"
+      },
+      "false_rejection": {
+        "numerator": 15,
+        "denominator": 520,
+        "rate": 0.028846153846153848,
+        "population": "supported_tasks"
+      },
+      "appropriate_fallback": {
+        "numerator": 142,
+        "denominator": 556,
+        "rate": 0.25539568345323743,
+        "population": "fallback_attempts"
+      },
+      "successful_direct_execution": {
+        "numerator": 15,
+        "denominator": 520,
+        "rate": 0.028846153846153848,
+        "population": "supported_tasks"
+      },
+      "successful_slm_assisted_execution": {
+        "numerator": 0,
+        "denominator": 520,
+        "rate": 0.0,
+        "population": "supported_tasks"
+      }
+    },
+    "lifecycle": {
+      "total_attempts": 600,
+      "acquired_candidates_admitted": 0,
+      "acquired_candidates_duplicate": 0,
+      "acquired_candidates_rejected_verification": 0,
+      "acquired_candidates_rejected_synthesis": 0,
+      "reuse_events": 0,
+      "distinct_reused_skills": 0,
+      "reuse_counts_by_skill": {},
+      "direct_deterministic_executions": 27,
+      "slm_assisted_reuse_executions": 0,
+      "fresh_planning_fallbacks": 556,
+      "fresh_or_precheck_without_reuse": 17,
+      "attempt_partition_reconciled": true,
+      "supported_partition": {
+        "reuse_executed": 27,
+        "fresh_planning_fallback": 493,
+        "fresh_or_miss_or_precheck": 0,
+        "supported_total": 520
+      }
+    },
+    "calls": {
+      "planning": 556,
+      "repair": 290,
+      "binding": 0,
+      "binding_repair": 0,
+      "embedding": 0,
+      "acquisition": 0,
+      "verification": 0,
+      "other": 0,
+      "total_generative_calls": 846,
+      "total_model_api_calls": 846
+    },
+    "tokens": {
+      "planning_input": 883670,
+      "planning_output": 74929,
+      "repair_input": 512966,
+      "repair_output": 40287,
+      "binding_input": 0,
+      "binding_output": 0,
+      "generative_input_total": 1396636,
+      "generative_output_total": 115216,
+      "generative_combined_total": 1511852,
+      "embedding_input_tokens": 0,
+      "embedding_tokens": 0,
+      "embedding_tokens_note": "zero_embedding_calls",
+      "input_total": 1396636,
+      "output_total": 115216,
+      "combined_total": 1511852
+    },
+    "latency_ms": {
+      "e2e": {
+        "n": 600,
+        "median": 1854.6047499985434,
+        "p25": 1283.2850249906187,
+        "p75": 2132.96962500317,
+        "p95": 3189.0628249908327
+      },
+      "planning": {
+        "n": 556,
+        "median": 900.060450003366,
+        "p25": 787.3154749977402,
+        "p75": 1247.2148000015295,
+        "p95": 1575.2841499925125
+      },
+      "execution": {
+        "n": 330,
+        "median": 0.7795499986968935,
+        "p25": 0.7047250037430786,
+        "p75": 0.8580249923397787,
+        "p95": 1.072395000664983
+      }
+    },
+    "throughput_correct_per_s": 0.12056722454796108,
+    "resources": {
+      "tracked_cpu_time_total_s": 222.765625,
+      "block_tracked_cpu_time_total_s": 444.84375,
+      "system_cpu_pct_avg": 26.03719399806293,
+      "system_cpu_pct_peak": 93.5,
+      "process_cpu_pct_avg_1core": 35.072933085261575,
+      "ram_baseline_mb": 14177.005696614584,
+      "ram_avg_mb": 14182.643324107612,
+      "ram_peak_sampled_max_mb": 15213.49609375,
+      "ram_incremental_peak_max_mb": 1053.35546875,
+      "ram_available_min_mb": 264.0625,
+      "swap_delta_total_mb": -15.0234375,
+      "gpu_util_pct_avg": 42.044276929605665,
+      "vram_avg_mb": 3568.30799550619,
+      "vram_peak_sampled_max_mb": 3612.59375,
+      "model_loaded_after_last": true,
+      "block_gross_gpu_energy_j": 112348.734,
+      "block_baseline_adjusted_gpu_energy_j": 100655.99983251866,
+      "storage_memory_db_bytes": 405504,
+      "storage_raw_log_bytes": 3777481
+    },
+    "correctness_normalized_efficiency": {
+      "gross_gpu_j_per_correct_task": 857.6239236641221,
+      "gross_gpu_j_note": null,
+      "cpu_s_per_correct_task": 1.7005009541984732,
+      "cpu_s_note": null,
+      "tokens_per_correct_task": 11540.854961832061,
+      "tokens_note": null
+    },
+    "acquisition_amortized_efficiency": {
+      "included": true,
+      "architecture_key": "b2_exact_fallback",
+      "acquisition_tokens": 130488,
+      "derivation_embedding_calls": 0,
+      "derivation_embedding_tokens": 0,
+      "acquisition_gross_gpu_j": 9485.361,
+      "cumulative_tokens": 1642340,
+      "cumulative_gross_gpu_j": 121834.095,
+      "amortized_tokens_per_correct": 12536.946564885497,
+      "amortized_gross_gpu_j_per_correct": 930.0312595419847,
+      "amortized_cpu_s_per_correct": 1.8529341603053435
+    }
+  },
+  "p8_e2_qwen3.5_2b_b3_semantic": {
+    "run_dir": "C:\\Users\\Pro\\Desktop\\apiaslm-v1.1\\runs\\phase8_heldout\\e2_runs\\p8_e2_qwen3.5_2b_b3_semantic",
+    "inference_origins": [
+      "real_ollama"
+    ],
+    "contains_mock_data": false,
+    "total_attempts": 600,
+    "completed_executions": 333,
+    "status_distribution": {
+      "completed": 333,
+      "failed_validation": 151,
+      "clarified": 27,
+      "failed_execution": 35,
+      "rejected_appropriately": 54
+    },
+    "failure_distribution": {
+      "non_numeric_data": 13,
+      "type_mismatch": 69,
+      "ambiguous_request": 27,
+      "column_not_found": 56,
+      "skill_incompatible": 27,
+      "unsupported_operation": 49,
+      "invalid_tool_args": 19,
+      "key_not_found": 5,
+      "invalid_json": 1,
+      "empty_input": 1
+    },
+    "supported_tasks_n": 520,
+    "supported_tasks_correct": 99,
+    "supported_tasks_incorrect": 421,
+    "supported_task_success_rate": 0.19038461538461537,
+    "appropriate_rejection_n": 60,
+    "appropriate_rejection_ok": 33,
+    "appropriate_clarification_n": 20,
+    "appropriate_clarification_ok": 10,
+    "false_rejection_count": 15,
+    "incorrect_clarification_count": 17,
+    "false_acceptance_count": 9,
+    "incompatible_reuse_count": 52,
+    "cache_hit_rate": 0.451114922813036,
+    "skill_selection_rate": 0.0,
+    "procedural_coverage_direct": 0.04038461538461539,
+    "conditional_skill_correctness": null,
+    "direct_execution_rate": 0.14038461538461539,
+    "slm_assisted_execution_rate": 0.0,
+    "fresh_planning_fallback_rate": 0.85,
+    "reliability": {
+      "invalid_request_acceptance": {
+        "numerator": 0,
+        "denominator": 0,
+        "rate": null,
+        "population": "invalid_requests"
+      },
+      "unsupported_request_acceptance": {
+        "numerator": 9,
+        "denominator": 60,
+        "rate": 0.15,
+        "population": "unsupported_requests"
+      },
+      "ambiguous_request_execution": {
+        "numerator": 0,
+        "denominator": 20,
+        "rate": 0.0,
+        "population": "ambiguous_requests"
+      },
+      "incompatible_selection": {
+        "numerator": 52,
+        "denominator": 520,
+        "rate": 0.1,
+        "population": "supported_tasks"
+      },
+      "incompatible_execution": {
+        "numerator": 52,
+        "denominator": 520,
+        "rate": 0.1,
+        "population": "supported_tasks"
+      },
+      "incorrect_procedural_output": {
+        "numerator": 421,
+        "denominator": 520,
+        "rate": 0.8096153846153846,
+        "population": "supported_tasks"
+      },
+      "compatible_selection_rejected_pre_exec": {
+        "numerator": 0,
+        "denominator": 520,
+        "rate": 0.0,
+        "population": "supported_tasks"
+      },
+      "false_rejection": {
+        "numerator": 15,
+        "denominator": 520,
+        "rate": 0.028846153846153848,
+        "population": "supported_tasks"
+      },
+      "appropriate_fallback": {
+        "numerator": 104,
+        "denominator": 510,
+        "rate": 0.20392156862745098,
+        "population": "fallback_attempts"
+      },
+      "successful_direct_execution": {
+        "numerator": 21,
+        "denominator": 520,
+        "rate": 0.04038461538461539,
+        "population": "supported_tasks"
+      },
+      "successful_slm_assisted_execution": {
+        "numerator": 0,
+        "denominator": 520,
+        "rate": 0.0,
+        "population": "supported_tasks"
+      }
+    },
+    "lifecycle": {
+      "total_attempts": 600,
+      "acquired_candidates_admitted": 0,
+      "acquired_candidates_duplicate": 0,
+      "acquired_candidates_rejected_verification": 0,
+      "acquired_candidates_rejected_synthesis": 0,
+      "reuse_events": 0,
+      "distinct_reused_skills": 0,
+      "reuse_counts_by_skill": {},
+      "direct_deterministic_executions": 73,
+      "slm_assisted_reuse_executions": 0,
+      "fresh_planning_fallbacks": 510,
+      "fresh_or_precheck_without_reuse": 17,
+      "attempt_partition_reconciled": true,
+      "supported_partition": {
+        "reuse_executed": 73,
+        "fresh_planning_fallback": 447,
+        "fresh_or_miss_or_precheck": 0,
+        "supported_total": 520
+      }
+    },
+    "calls": {
+      "planning": 510,
+      "repair": 287,
+      "binding": 0,
+      "binding_repair": 0,
+      "embedding": 583,
+      "acquisition": 0,
+      "verification": 0,
+      "other": 0,
+      "total_generative_calls": 797,
+      "total_model_api_calls": 1380
+    },
+    "tokens": {
+      "planning_input": 813157,
+      "planning_output": 68962,
+      "repair_input": 507527,
+      "repair_output": 39769,
+      "binding_input": 0,
+      "binding_output": 0,
+      "generative_input_total": 1320684,
+      "generative_output_total": 108731,
+      "generative_combined_total": 1429415,
+      "embedding_input_tokens": 14886,
+      "embedding_tokens": 14886,
+      "embedding_tokens_note": "measured_api_embed_prompt_eval_count",
+      "input_total": 1320684,
+      "output_total": 108731,
+      "combined_total": 1429415
+    },
+    "latency_ms": {
+      "e2e": {
+        "n": 600,
+        "median": 2013.8450999997985,
+        "p25": 1352.5685999975394,
+        "p75": 2339.616850008042,
+        "p95": 3425.825090000126
+      },
+      "planning": {
+        "n": 510,
+        "median": 872.2577999997156,
+        "p25": 790.2521250009613,
+        "p75": 1270.5820749997656,
+        "p95": 1621.4125449925166
+      },
+      "execution": {
+        "n": 333,
+        "median": 0.8191000006263494,
+        "p25": 0.7403999998132349,
+        "p75": 0.9202000001096167,
+        "p95": 1.2001200000668175
+      }
+    },
+    "throughput_correct_per_s": 0.08598805113620592,
+    "resources": {
+      "tracked_cpu_time_total_s": 309.21875,
+      "block_tracked_cpu_time_total_s": 504.890625,
+      "system_cpu_pct_avg": 22.920792457674768,
+      "system_cpu_pct_peak": 100.0,
+      "process_cpu_pct_avg_1core": 42.919717651210355,
+      "ram_baseline_mb": 14757.821536458334,
+      "ram_avg_mb": 14763.929367518083,
+      "ram_peak_sampled_max_mb": 15337.6328125,
+      "ram_incremental_peak_max_mb": 1559.07421875,
+      "ram_available_min_mb": 139.92578125,
+      "swap_delta_total_mb": 1411.06640625,
+      "gpu_util_pct_avg": 36.927558347348715,
+      "vram_avg_mb": 4189.347435438403,
+      "vram_peak_sampled_max_mb": 4457.7578125,
+      "model_loaded_after_last": true,
+      "block_gross_gpu_energy_j": 105187.451,
+      "block_baseline_adjusted_gpu_energy_j": 77852.85249635746,
+      "storage_memory_db_bytes": 405504,
+      "storage_raw_log_bytes": 3934794
+    },
+    "correctness_normalized_efficiency": {
+      "gross_gpu_j_per_correct_task": 1062.4995050505051,
+      "gross_gpu_j_note": null,
+      "cpu_s_per_correct_task": 3.123421717171717,
+      "cpu_s_note": null,
+      "tokens_per_correct_task": 14438.535353535353,
+      "tokens_note": null
+    },
+    "acquisition_amortized_efficiency": {
+      "included": true,
+      "architecture_key": "b3_semantic_fallback",
+      "acquisition_tokens": 130488,
+      "derivation_embedding_calls": 0,
+      "derivation_embedding_tokens": 0,
+      "acquisition_gross_gpu_j": 9485.361,
+      "cumulative_tokens": 1559903,
+      "cumulative_gross_gpu_j": 114672.812,
+      "amortized_tokens_per_correct": 15756.59595959596,
+      "amortized_gross_gpu_j_per_correct": 1158.3112323232324,
+      "amortized_cpu_s_per_correct": 3.3251262626262625
+    }
+  },
+  "p8_e2_qwen3.5_2b_b4_rag": {
+    "run_dir": "C:\\Users\\Pro\\Desktop\\apiaslm-v1.1\\runs\\phase8_heldout\\e2_runs\\p8_e2_qwen3.5_2b_b4_rag",
+    "inference_origins": [
+      "real_ollama"
+    ],
+    "contains_mock_data": false,
+    "total_attempts": 600,
+    "completed_executions": 422,
+    "status_distribution": {
+      "completed": 422,
+      "failed_execution": 19,
+      "failed_validation": 77,
+      "rejected_appropriately": 66,
+      "clarified": 16
+    },
+    "failure_distribution": {
+      "column_not_found": 32,
+      "type_mismatch": 40,
+      "unsupported_operation": 61,
+      "non_numeric_data": 11,
+      "invalid_tool_args": 5,
+      "ambiguous_request": 16,
+      "empty_input": 8,
+      "skill_incompatible": 5
+    },
+    "supported_tasks_n": 520,
+    "supported_tasks_correct": 185,
+    "supported_tasks_incorrect": 335,
+    "supported_task_success_rate": 0.3557692307692308,
+    "appropriate_rejection_n": 60,
+    "appropriate_rejection_ok": 44,
+    "appropriate_clarification_n": 20,
+    "appropriate_clarification_ok": 10,
+    "false_rejection_count": 18,
+    "incorrect_clarification_count": 6,
+    "false_acceptance_count": 0,
+    "incompatible_reuse_count": 0,
+    "cache_hit_rate": null,
+    "skill_selection_rate": 0.0,
+    "procedural_coverage_direct": 0.0,
+    "conditional_skill_correctness": null,
+    "direct_execution_rate": 0.0,
+    "slm_assisted_execution_rate": 0.0,
+    "fresh_planning_fallback_rate": 0.0,
+    "reliability": {
+      "invalid_request_acceptance": {
+        "numerator": 0,
+        "denominator": 0,
+        "rate": null,
+        "population": "invalid_requests"
+      },
+      "unsupported_request_acceptance": {
+        "numerator": 0,
+        "denominator": 60,
+        "rate": 0.0,
+        "population": "unsupported_requests"
+      },
+      "ambiguous_request_execution": {
+        "numerator": 0,
+        "denominator": 20,
+        "rate": 0.0,
+        "population": "ambiguous_requests"
+      },
+      "incompatible_selection": {
+        "numerator": 0,
+        "denominator": 520,
+        "rate": 0.0,
+        "population": "supported_tasks"
+      },
+      "incompatible_execution": {
+        "numerator": 0,
+        "denominator": 520,
+        "rate": 0.0,
+        "population": "supported_tasks"
+      },
+      "incorrect_procedural_output": {
+        "numerator": 335,
+        "denominator": 520,
+        "rate": 0.6442307692307693,
+        "population": "supported_tasks"
+      },
+      "compatible_selection_rejected_pre_exec": {
+        "numerator": 0,
+        "denominator": 520,
+        "rate": 0.0,
+        "population": "supported_tasks"
+      },
+      "false_rejection": {
+        "numerator": 18,
+        "denominator": 520,
+        "rate": 0.03461538461538462,
+        "population": "supported_tasks"
+      },
+      "appropriate_fallback": {
+        "numerator": 0,
+        "denominator": 0,
+        "rate": null,
+        "population": "fallback_attempts"
+      },
+      "successful_direct_execution": {
+        "numerator": 0,
+        "denominator": 520,
+        "rate": 0.0,
+        "population": "supported_tasks"
+      },
+      "successful_slm_assisted_execution": {
+        "numerator": 0,
+        "denominator": 520,
+        "rate": 0.0,
+        "population": "supported_tasks"
+      }
+    },
+    "lifecycle": {
+      "total_attempts": 600,
+      "acquired_candidates_admitted": 0,
+      "acquired_candidates_duplicate": 0,
+      "acquired_candidates_rejected_verification": 0,
+      "acquired_candidates_rejected_synthesis": 0,
+      "reuse_events": 0,
+      "distinct_reused_skills": 0,
+      "reuse_counts_by_skill": {},
+      "direct_deterministic_executions": 0,
+      "slm_assisted_reuse_executions": 0,
+      "fresh_planning_fallbacks": 0,
+      "fresh_or_precheck_without_reuse": 600,
+      "attempt_partition_reconciled": true,
+      "supported_partition": {
+        "reuse_executed": 0,
+        "fresh_planning_fallback": 0,
+        "fresh_or_miss_or_precheck": 520,
+        "supported_total": 520
+      }
+    },
+    "calls": {
+      "planning": 583,
+      "repair": 171,
+      "binding": 0,
+      "binding_repair": 0,
+      "embedding": 583,
+      "acquisition": 0,
+      "verification": 0,
+      "other": 0,
+      "total_generative_calls": 754,
+      "total_model_api_calls": 1337
+    },
+    "tokens": {
+      "planning_input": 1208678,
+      "planning_output": 101540,
+      "repair_input": 392265,
+      "repair_output": 28356,
+      "binding_input": 0,
+      "binding_output": 0,
+      "generative_input_total": 1600943,
+      "generative_output_total": 129896,
+      "generative_combined_total": 1730839,
+      "embedding_input_tokens": 14886,
+      "embedding_tokens": 14886,
+      "embedding_tokens_note": "measured_api_embed_prompt_eval_count",
+      "input_total": 1600943,
+      "output_total": 129896,
+      "combined_total": 1730839
+    },
+    "latency_ms": {
+      "e2e": {
+        "n": 600,
+        "median": 1871.0879500004012,
+        "p25": 1680.7635000009213,
+        "p75": 2159.1781000010997,
+        "p95": 3592.564275001132
+      },
+      "planning": {
+        "n": 583,
+        "median": 1239.0488000000914,
+        "p25": 1024.763499999608,
+        "p75": 1359.2318999999407,
+        "p95": 1593.7240200006272
+      },
+      "execution": {
+        "n": 422,
+        "median": 0.8875499997884617,
+        "p25": 0.8033750004869944,
+        "p75": 0.9851999998318206,
+        "p95": 1.2909249991935212
+      }
+    },
+    "throughput_correct_per_s": 0.15018203236583946,
+    "resources": {
+      "tracked_cpu_time_total_s": 301.375,
+      "block_tracked_cpu_time_total_s": 507.6875,
+      "system_cpu_pct_avg": 24.77249270948623,
+      "system_cpu_pct_peak": 100.0,
+      "process_cpu_pct_avg_1core": 32.81512456900588,
+      "ram_baseline_mb": 14627.82638671875,
+      "ram_avg_mb": 14628.62627758156,
+      "ram_peak_sampled_max_mb": 15106.265625,
+      "ram_incremental_peak_max_mb": 229.59765625,
+      "ram_available_min_mb": 371.29296875,
+      "swap_delta_total_mb": 104.8359375,
+      "gpu_util_pct_avg": 44.91129063504012,
+      "vram_avg_mb": 4246.197799228129,
+      "vram_peak_sampled_max_mb": 4272.5390625,
+      "model_loaded_after_last": true,
+      "block_gross_gpu_energy_j": 128734.853,
+      "block_baseline_adjusted_gpu_energy_j": 107442.86734299669,
+      "storage_memory_db_bytes": 405504,
+      "storage_raw_log_bytes": 3969968
+    },
+    "correctness_normalized_efficiency": {
+      "gross_gpu_j_per_correct_task": 695.8640702702703,
+      "gross_gpu_j_note": null,
+      "cpu_s_per_correct_task": 1.6290540540540541,
+      "cpu_s_note": null,
+      "tokens_per_correct_task": 9355.886486486486,
+      "tokens_note": null
+    },
+    "acquisition_amortized_efficiency": {
+      "included": true,
+      "architecture_key": "b4_rag_guidance",
+      "acquisition_tokens": 130488,
+      "derivation_embedding_calls": 0,
+      "derivation_embedding_tokens": 0,
+      "acquisition_gross_gpu_j": 9485.361,
+      "cumulative_tokens": 1861327,
+      "cumulative_gross_gpu_j": 138220.214,
+      "amortized_tokens_per_correct": 10061.227027027027,
+      "amortized_gross_gpu_j_per_correct": 747.1362918918919,
+      "amortized_cpu_s_per_correct": 1.7369932432432433
+    }
+  },
+  "p8_e2_qwen3.5_2b_b5_structural": {
+    "run_dir": "C:\\Users\\Pro\\Desktop\\apiaslm-v1.1\\runs\\phase8_heldout\\e2_runs\\p8_e2_qwen3.5_2b_b5_structural",
+    "inference_origins": [
+      "real_ollama"
+    ],
+    "contains_mock_data": false,
+    "total_attempts": 600,
+    "completed_executions": 328,
+    "status_distribution": {
+      "completed": 328,
+      "failed_validation": 159,
+      "clarified": 27,
+      "failed_execution": 32,
+      "rejected_appropriately": 54
+    },
+    "failure_distribution": {
+      "non_numeric_data": 13,
+      "type_mismatch": 74,
+      "ambiguous_request": 27,
+      "column_not_found": 53,
+      "skill_incompatible": 27,
+      "unsupported_operation": 49,
+      "key_not_found": 6,
+      "invalid_tool_args": 21,
+      "invalid_json": 1,
+      "empty_input": 1
+    },
+    "supported_tasks_n": 520,
+    "supported_tasks_correct": 157,
+    "supported_tasks_incorrect": 363,
+    "supported_task_success_rate": 0.3019230769230769,
+    "appropriate_rejection_n": 60,
+    "appropriate_rejection_ok": 33,
+    "appropriate_clarification_n": 20,
+    "appropriate_clarification_ok": 10,
+    "false_rejection_count": 15,
+    "incorrect_clarification_count": 17,
+    "false_acceptance_count": 9,
+    "incompatible_reuse_count": 6,
+    "cache_hit_rate": 0.14166666666666666,
+    "skill_selection_rate": 0.16346153846153846,
+    "procedural_coverage_direct": 0.1519230769230769,
+    "conditional_skill_correctness": 0.9294117647058824,
+    "direct_execution_rate": 0.16346153846153846,
+    "slm_assisted_execution_rate": 0.0,
+    "fresh_planning_fallback_rate": 0.83,
+    "reliability": {
+      "invalid_request_acceptance": {
+        "numerator": 0,
+        "denominator": 0,
+        "rate": null,
+        "population": "invalid_requests"
+      },
+      "unsupported_request_acceptance": {
+        "numerator": 9,
+        "denominator": 60,
+        "rate": 0.15,
+        "population": "unsupported_requests"
+      },
+      "ambiguous_request_execution": {
+        "numerator": 0,
+        "denominator": 20,
+        "rate": 0.0,
+        "population": "ambiguous_requests"
+      },
+      "incompatible_selection": {
+        "numerator": 6,
+        "denominator": 520,
+        "rate": 0.011538461538461539,
+        "population": "supported_tasks"
+      },
+      "incompatible_execution": {
+        "numerator": 6,
+        "denominator": 520,
+        "rate": 0.011538461538461539,
+        "population": "supported_tasks"
+      },
+      "incorrect_procedural_output": {
+        "numerator": 363,
+        "denominator": 520,
+        "rate": 0.698076923076923,
+        "population": "supported_tasks"
+      },
+      "compatible_selection_rejected_pre_exec": {
+        "numerator": 0,
+        "denominator": 520,
+        "rate": 0.0,
+        "population": "supported_tasks"
+      },
+      "false_rejection": {
+        "numerator": 15,
+        "denominator": 520,
+        "rate": 0.028846153846153848,
+        "population": "supported_tasks"
+      },
+      "appropriate_fallback": {
+        "numerator": 104,
+        "denominator": 498,
+        "rate": 0.20883534136546184,
+        "population": "fallback_attempts"
+      },
+      "successful_direct_execution": {
+        "numerator": 79,
+        "denominator": 520,
+        "rate": 0.1519230769230769,
+        "population": "supported_tasks"
+      },
+      "successful_slm_assisted_execution": {
+        "numerator": 0,
+        "denominator": 520,
+        "rate": 0.0,
+        "population": "supported_tasks"
+      }
+    },
+    "lifecycle": {
+      "total_attempts": 600,
+      "acquired_candidates_admitted": 0,
+      "acquired_candidates_duplicate": 0,
+      "acquired_candidates_rejected_verification": 0,
+      "acquired_candidates_rejected_synthesis": 0,
+      "reuse_events": 85,
+      "distinct_reused_skills": 5,
+      "reuse_counts_by_skill": {
+        "sk_csv_sort_first_a832af40": 25,
+        "sk_csv_sort_first_9003d0a7": 21,
+        "sk_csv_group_mapping_39ecd770": 15,
+        "sk_json_extract_path_725aaae0": 14,
+        "sk_txt_extract_kv_3072868e": 10
+      },
+      "direct_deterministic_executions": 85,
+      "slm_assisted_reuse_executions": 0,
+      "fresh_planning_fallbacks": 498,
+      "fresh_or_precheck_without_reuse": 17,
+      "attempt_partition_reconciled": true,
+      "supported_partition": {
+        "reuse_executed": 85,
+        "fresh_planning_fallback": 435,
+        "fresh_or_miss_or_precheck": 0,
+        "supported_total": 520
+      },
+      "db_total_skills": 6,
+      "db_unique_verified_skills": 6,
+      "db_rejected_skills": 0,
+      "db_quarantined_skills": 0,
+      "db_recorded_usage_events": 0,
+      "db_recorded_success_events": 0
+    },
+    "calls": {
+      "planning": 498,
+      "repair": 253,
+      "binding": 0,
+      "binding_repair": 0,
+      "embedding": 0,
+      "acquisition": 0,
+      "verification": 0,
+      "other": 0,
+      "total_generative_calls": 751,
+      "total_model_api_calls": 751
+    },
+    "tokens": {
+      "planning_input": 791539,
+      "planning_output": 70763,
+      "repair_input": 449965,
+      "repair_output": 35818,
+      "binding_input": 0,
+      "binding_output": 0,
+      "generative_input_total": 1241504,
+      "generative_output_total": 106581,
+      "generative_combined_total": 1348085,
+      "embedding_input_tokens": 0,
+      "embedding_tokens": 0,
+      "embedding_tokens_note": "zero_embedding_calls",
+      "input_total": 1241504,
+      "output_total": 106581,
+      "combined_total": 1348085
+    },
+    "latency_ms": {
+      "e2e": {
+        "n": 600,
+        "median": 1708.5483000009845,
+        "p25": 1144.6712250003657,
+        "p75": 2101.4509250007904,
+        "p95": 3212.4268299994583
+      },
+      "planning": {
+        "n": 498,
+        "median": 940.1685000002544,
+        "p25": 796.6771999999764,
+        "p75": 1296.6966499998307,
+        "p95": 1620.123254999453
+      },
+      "execution": {
+        "n": 328,
+        "median": 0.9485000000495347,
+        "p25": 0.7791249995534599,
+        "p75": 1.0529249993851408,
+        "p95": 1.3229799998043745
+      }
+    },
+    "throughput_correct_per_s": 0.1561782197565561,
+    "resources": {
+      "tracked_cpu_time_total_s": 189.828125,
+      "block_tracked_cpu_time_total_s": 396.765625,
+      "system_cpu_pct_avg": 25.457202657097437,
+      "system_cpu_pct_peak": 100.0,
+      "process_cpu_pct_avg_1core": 46.84033179502546,
+      "ram_baseline_mb": 14726.8212109375,
+      "ram_avg_mb": 14733.831834175686,
+      "ram_peak_sampled_max_mb": 15107.94921875,
+      "ram_incremental_peak_max_mb": 274.09375,
+      "ram_available_min_mb": 369.609375,
+      "swap_delta_total_mb": -302.7734375,
+      "gpu_util_pct_avg": 41.72249867821312,
+      "vram_avg_mb": 4173.630307577846,
+      "vram_peak_sampled_max_mb": 4269.2890625,
+      "model_loaded_after_last": true,
+      "block_gross_gpu_energy_j": 103904.25899999999,
+      "block_baseline_adjusted_gpu_energy_j": 85666.9873252579,
+      "storage_memory_db_bytes": 155648,
+      "storage_raw_log_bytes": 3917037
+    },
+    "correctness_normalized_efficiency": {
+      "gross_gpu_j_per_correct_task": 661.8105668789808,
+      "gross_gpu_j_note": null,
+      "cpu_s_per_correct_task": 1.2090963375796178,
+      "cpu_s_note": null,
+      "tokens_per_correct_task": 8586.528662420382,
+      "tokens_note": null
+    },
+    "acquisition_amortized_efficiency": {
+      "included": true,
+      "architecture_key": "b5_structural",
+      "acquisition_tokens": 130488,
+      "derivation_embedding_calls": 0,
+      "derivation_embedding_tokens": 0,
+      "acquisition_gross_gpu_j": 9485.361,
+      "cumulative_tokens": 1478573,
+      "cumulative_gross_gpu_j": 113389.62,
+      "amortized_tokens_per_correct": 9417.662420382165,
+      "amortized_gross_gpu_j_per_correct": 722.2268789808917,
+      "amortized_cpu_s_per_correct": 1.3362858280254777
+    }
+  },
+  "p8_e2_qwen3.5_4b_b2_strict": {
+    "run_dir": "C:\\Users\\Pro\\Desktop\\apiaslm-v1.1\\runs\\phase8_heldout\\e2_runs\\p8_e2_qwen3.5_4b_b2_strict",
+    "inference_origins": [
+      "real_ollama"
+    ],
+    "contains_mock_data": false,
+    "total_attempts": 600,
+    "completed_executions": 36,
+    "status_distribution": {
+      "failed_cache_miss": 547,
+      "rejected_appropriately": 17,
+      "completed": 36
+    },
+    "failure_distribution": {
+      "cache_miss": 547,
+      "unsupported_operation": 12,
+      "invalid_tool_args": 5
+    },
+    "supported_tasks_n": 520,
+    "supported_tasks_correct": 35,
+    "supported_tasks_incorrect": 485,
+    "supported_task_success_rate": 0.0673076923076923,
+    "appropriate_rejection_n": 60,
+    "appropriate_rejection_ok": 17,
+    "appropriate_clarification_n": 20,
+    "appropriate_clarification_ok": 0,
+    "false_rejection_count": 0,
+    "incorrect_clarification_count": 0,
+    "false_acceptance_count": 0,
+    "incompatible_reuse_count": 1,
+    "cache_hit_rate": 0.06174957118353345,
+    "skill_selection_rate": 0.0,
+    "procedural_coverage_direct": 0.0673076923076923,
+    "conditional_skill_correctness": null,
+    "direct_execution_rate": 0.06923076923076923,
+    "slm_assisted_execution_rate": 0.0,
+    "fresh_planning_fallback_rate": 0.0,
+    "reliability": {
+      "invalid_request_acceptance": {
+        "numerator": 0,
+        "denominator": 0,
+        "rate": null,
+        "population": "invalid_requests"
+      },
+      "unsupported_request_acceptance": {
+        "numerator": 0,
+        "denominator": 60,
+        "rate": 0.0,
+        "population": "unsupported_requests"
+      },
+      "ambiguous_request_execution": {
+        "numerator": 0,
+        "denominator": 20,
+        "rate": 0.0,
+        "population": "ambiguous_requests"
+      },
+      "incompatible_selection": {
+        "numerator": 1,
+        "denominator": 520,
+        "rate": 0.0019230769230769232,
+        "population": "supported_tasks"
+      },
+      "incompatible_execution": {
+        "numerator": 1,
+        "denominator": 520,
+        "rate": 0.0019230769230769232,
+        "population": "supported_tasks"
+      },
+      "incorrect_procedural_output": {
+        "numerator": 485,
+        "denominator": 520,
+        "rate": 0.9326923076923077,
+        "population": "supported_tasks"
+      },
+      "compatible_selection_rejected_pre_exec": {
+        "numerator": 0,
+        "denominator": 520,
+        "rate": 0.0,
+        "population": "supported_tasks"
+      },
+      "false_rejection": {
+        "numerator": 0,
+        "denominator": 520,
+        "rate": 0.0,
+        "population": "supported_tasks"
+      },
+      "appropriate_fallback": {
+        "numerator": 0,
+        "denominator": 0,
+        "rate": null,
+        "population": "fallback_attempts"
+      },
+      "successful_direct_execution": {
+        "numerator": 35,
+        "denominator": 520,
+        "rate": 0.0673076923076923,
+        "population": "supported_tasks"
+      },
+      "successful_slm_assisted_execution": {
+        "numerator": 0,
+        "denominator": 520,
+        "rate": 0.0,
+        "population": "supported_tasks"
+      }
+    },
+    "lifecycle": {
+      "total_attempts": 600,
+      "acquired_candidates_admitted": 0,
+      "acquired_candidates_duplicate": 0,
+      "acquired_candidates_rejected_verification": 0,
+      "acquired_candidates_rejected_synthesis": 0,
+      "reuse_events": 0,
+      "distinct_reused_skills": 0,
+      "reuse_counts_by_skill": {},
+      "direct_deterministic_executions": 36,
+      "slm_assisted_reuse_executions": 0,
+      "fresh_planning_fallbacks": 0,
+      "fresh_or_precheck_without_reuse": 564,
+      "attempt_partition_reconciled": true,
+      "supported_partition": {
+        "reuse_executed": 36,
+        "fresh_planning_fallback": 0,
+        "fresh_or_miss_or_precheck": 484,
+        "supported_total": 520
+      }
+    },
+    "calls": {
+      "planning": 0,
+      "repair": 0,
+      "binding": 0,
+      "binding_repair": 0,
+      "embedding": 0,
+      "acquisition": 0,
+      "verification": 0,
+      "other": 0,
+      "total_generative_calls": 0,
+      "total_model_api_calls": 0
+    },
+    "tokens": {
+      "planning_input": 0,
+      "planning_output": 0,
+      "repair_input": 0,
+      "repair_output": 0,
+      "binding_input": 0,
+      "binding_output": 0,
+      "generative_input_total": 0,
+      "generative_output_total": 0,
+      "generative_combined_total": 0,
+      "embedding_input_tokens": 0,
+      "embedding_tokens": 0,
+      "embedding_tokens_note": "zero_embedding_calls",
+      "input_total": 0,
+      "output_total": 0,
+      "combined_total": 0
+    },
+    "latency_ms": {
+      "e2e": {
+        "n": 600,
+        "median": 349.33264999926905,
+        "p25": 344.04600000016217,
+        "p75": 357.37990000006903,
+        "p95": 372.1411849997821
+      },
+      "planning": {
+        "n": 0,
+        "median": null,
+        "p25": null,
+        "p75": null,
+        "p95": null
+      },
+      "execution": {
+        "n": 36,
+        "median": 0.7458500003849622,
+        "p25": 0.6861500000923115,
+        "p75": 0.8109250002235058,
+        "p95": 0.9248999986084527
+      }
+    },
+    "throughput_correct_per_s": 0.16599720326581346,
+    "resources": {
+      "tracked_cpu_time_total_s": 7.25,
+      "block_tracked_cpu_time_total_s": 208.71875,
+      "system_cpu_pct_avg": 15.179875,
+      "system_cpu_pct_peak": 100.0,
+      "process_cpu_pct_avg_1core": 127.47767976952595,
+      "ram_baseline_mb": 5881.9930208333335,
+      "ram_avg_mb": 5883.924373372396,
+      "ram_peak_sampled_max_mb": 6046.64453125,
+      "ram_incremental_peak_max_mb": 38.02734375,
+      "ram_available_min_mb": 9430.9140625,
+      "swap_delta_total_mb": 0.0,
+      "gpu_util_pct_avg": 1.38,
+      "vram_avg_mb": 1373.3876041666667,
+      "vram_peak_sampled_max_mb": 1391.71875,
+      "model_loaded_after_last": false,
+      "block_gross_gpu_energy_j": 3865.487,
+      "block_baseline_adjusted_gpu_energy_j": 205.18810845788948,
+      "storage_memory_db_bytes": 540672,
+      "storage_raw_log_bytes": 3125760
+    },
+    "correctness_normalized_efficiency": {
+      "gross_gpu_j_per_correct_task": 110.44248571428572,
+      "gross_gpu_j_note": null,
+      "cpu_s_per_correct_task": 0.20714285714285716,
+      "cpu_s_note": null,
+      "tokens_per_correct_task": 0.0,
+      "tokens_note": null
+    },
+    "acquisition_amortized_efficiency": {
+      "included": true,
+      "architecture_key": "b2_exact_strict",
+      "acquisition_tokens": 95483,
+      "derivation_embedding_calls": 0,
+      "derivation_embedding_tokens": 0,
+      "acquisition_gross_gpu_j": 11216.694,
+      "cumulative_tokens": 95483,
+      "cumulative_gross_gpu_j": 15082.181,
+      "amortized_tokens_per_correct": 2728.0857142857144,
+      "amortized_gross_gpu_j_per_correct": 430.91945714285714,
+      "amortized_cpu_s_per_correct": 0.7629464285714286
+    }
+  },
+  "p8_e2_qwen3.5_4b_b2_fallback": {
+    "run_dir": "C:\\Users\\Pro\\Desktop\\apiaslm-v1.1\\runs\\phase8_heldout\\e2_runs\\p8_e2_qwen3.5_4b_b2_fallback",
+    "inference_origins": [
+      "real_ollama"
+    ],
+    "contains_mock_data": false,
+    "total_attempts": 600,
+    "completed_executions": 440,
+    "status_distribution": {
+      "completed": 440,
+      "failed_execution": 15,
+      "failed_validation": 73,
+      "rejected_appropriately": 62,
+      "clarified": 10
+    },
+    "failure_distribution": {
+      "column_not_found": 68,
+      "unsupported_operation": 57,
+      "invalid_tool_args": 5,
+      "ambiguous_request": 10,
+      "type_mismatch": 14,
+      "empty_input": 1,
+      "non_numeric_data": 5
+    },
+    "supported_tasks_n": 520,
+    "supported_tasks_correct": 409,
+    "supported_tasks_incorrect": 111,
+    "supported_task_success_rate": 0.7865384615384615,
+    "appropriate_rejection_n": 60,
+    "appropriate_rejection_ok": 53,
+    "appropriate_clarification_n": 20,
+    "appropriate_clarification_ok": 10,
+    "false_rejection_count": 0,
+    "incorrect_clarification_count": 0,
+    "false_acceptance_count": 0,
+    "incompatible_reuse_count": 1,
+    "cache_hit_rate": 0.06174957118353345,
+    "skill_selection_rate": 0.0,
+    "procedural_coverage_direct": 0.0673076923076923,
+    "conditional_skill_correctness": null,
+    "direct_execution_rate": 0.06923076923076923,
+    "slm_assisted_execution_rate": 0.0,
+    "fresh_planning_fallback_rate": 0.9116666666666666,
+    "reliability": {
+      "invalid_request_acceptance": {
+        "numerator": 0,
+        "denominator": 0,
+        "rate": null,
+        "population": "invalid_requests"
+      },
+      "unsupported_request_acceptance": {
+        "numerator": 0,
+        "denominator": 60,
+        "rate": 0.0,
+        "population": "unsupported_requests"
+      },
+      "ambiguous_request_execution": {
+        "numerator": 0,
+        "denominator": 20,
+        "rate": 0.0,
+        "population": "ambiguous_requests"
+      },
+      "incompatible_selection": {
+        "numerator": 1,
+        "denominator": 520,
+        "rate": 0.0019230769230769232,
+        "population": "supported_tasks"
+      },
+      "incompatible_execution": {
+        "numerator": 1,
+        "denominator": 520,
+        "rate": 0.0019230769230769232,
+        "population": "supported_tasks"
+      },
+      "incorrect_procedural_output": {
+        "numerator": 111,
+        "denominator": 520,
+        "rate": 0.21346153846153845,
+        "population": "supported_tasks"
+      },
+      "compatible_selection_rejected_pre_exec": {
+        "numerator": 0,
+        "denominator": 520,
+        "rate": 0.0,
+        "population": "supported_tasks"
+      },
+      "false_rejection": {
+        "numerator": 0,
+        "denominator": 520,
+        "rate": 0.0,
+        "population": "supported_tasks"
+      },
+      "appropriate_fallback": {
+        "numerator": 420,
+        "denominator": 547,
+        "rate": 0.7678244972577697,
+        "population": "fallback_attempts"
+      },
+      "successful_direct_execution": {
+        "numerator": 35,
+        "denominator": 520,
+        "rate": 0.0673076923076923,
+        "population": "supported_tasks"
+      },
+      "successful_slm_assisted_execution": {
+        "numerator": 0,
+        "denominator": 520,
+        "rate": 0.0,
+        "population": "supported_tasks"
+      }
+    },
+    "lifecycle": {
+      "total_attempts": 600,
+      "acquired_candidates_admitted": 0,
+      "acquired_candidates_duplicate": 0,
+      "acquired_candidates_rejected_verification": 0,
+      "acquired_candidates_rejected_synthesis": 0,
+      "reuse_events": 0,
+      "distinct_reused_skills": 0,
+      "reuse_counts_by_skill": {},
+      "direct_deterministic_executions": 36,
+      "slm_assisted_reuse_executions": 0,
+      "fresh_planning_fallbacks": 547,
+      "fresh_or_precheck_without_reuse": 17,
+      "attempt_partition_reconciled": true,
+      "supported_partition": {
+        "reuse_executed": 36,
+        "fresh_planning_fallback": 484,
+        "fresh_or_miss_or_precheck": 0,
+        "supported_total": 520
+      }
+    },
+    "calls": {
+      "planning": 547,
+      "repair": 123,
+      "binding": 0,
+      "binding_repair": 0,
+      "embedding": 0,
+      "acquisition": 0,
+      "verification": 0,
+      "other": 0,
+      "total_generative_calls": 670,
+      "total_model_api_calls": 670
+    },
+    "tokens": {
+      "planning_input": 869155,
+      "planning_output": 50767,
+      "repair_input": 216163,
+      "repair_output": 11686,
+      "binding_input": 0,
+      "binding_output": 0,
+      "generative_input_total": 1085318,
+      "generative_output_total": 62453,
+      "generative_combined_total": 1147771,
+      "embedding_input_tokens": 0,
+      "embedding_tokens": 0,
+      "embedding_tokens_note": "zero_embedding_calls",
+      "input_total": 1085318,
+      "output_total": 62453,
+      "combined_total": 1147771
+    },
+    "latency_ms": {
+      "e2e": {
+        "n": 600,
+        "median": 1725.2288499994393,
+        "p25": 1476.343349999297,
+        "p75": 2052.143425000395,
+        "p95": 3546.604179999667
+      },
+      "planning": {
+        "n": 547,
+        "median": 1354.621300000872,
+        "p25": 1127.1991999992679,
+        "p75": 1605.722200000855,
+        "p95": 1830.9628900005919
+      },
+      "execution": {
+        "n": 440,
+        "median": 1.0095500001625624,
+        "p25": 0.9149750003416557,
+        "p75": 1.0957249996863538,
+        "p95": 1.401470000564586
+      }
+    },
+    "throughput_correct_per_s": 0.3662906570408131,
+    "resources": {
+      "tracked_cpu_time_total_s": 181.203125,
+      "block_tracked_cpu_time_total_s": 389.328125,
+      "system_cpu_pct_avg": 27.607630289548396,
+      "system_cpu_pct_peak": 90.5,
+      "process_cpu_pct_avg_1core": 29.239762813363633,
+      "ram_baseline_mb": 14380.24005859375,
+      "ram_avg_mb": 14387.16000154643,
+      "ram_peak_sampled_max_mb": 15213.078125,
+      "ram_incremental_peak_max_mb": 1151.19921875,
+      "ram_available_min_mb": 264.48046875,
+      "swap_delta_total_mb": 182.0,
+      "gpu_util_pct_avg": 55.00660331692476,
+      "vram_avg_mb": 5152.834476374873,
+      "vram_peak_sampled_max_mb": 5182.25390625,
+      "model_loaded_after_last": true,
+      "block_gross_gpu_energy_j": 132159.032,
+      "block_baseline_adjusted_gpu_energy_j": 115425.19079387978,
+      "storage_memory_db_bytes": 540672,
+      "storage_raw_log_bytes": 3829318
+    },
+    "correctness_normalized_efficiency": {
+      "gross_gpu_j_per_correct_task": 323.127217603912,
+      "gross_gpu_j_note": null,
+      "cpu_s_per_correct_task": 0.44303942542787283,
+      "cpu_s_note": null,
+      "tokens_per_correct_task": 2806.286063569682,
+      "tokens_note": null
+    },
+    "acquisition_amortized_efficiency": {
+      "included": true,
+      "architecture_key": "b2_exact_fallback",
+      "acquisition_tokens": 95483,
+      "derivation_embedding_calls": 0,
+      "derivation_embedding_tokens": 0,
+      "acquisition_gross_gpu_j": 11216.694,
+      "cumulative_tokens": 1243254,
+      "cumulative_gross_gpu_j": 143375.726,
+      "amortized_tokens_per_correct": 3039.7408312958437,
+      "amortized_gross_gpu_j_per_correct": 350.5518973105134,
+      "amortized_cpu_s_per_correct": 0.4906020782396088
+    }
+  },
+  "p8_e2_qwen3.5_4b_b3_semantic": {
+    "run_dir": "C:\\Users\\Pro\\Desktop\\apiaslm-v1.1\\runs\\phase8_heldout\\e2_runs\\p8_e2_qwen3.5_4b_b3_semantic",
+    "inference_origins": [
+      "real_ollama"
+    ],
+    "contains_mock_data": false,
+    "total_attempts": 600,
+    "completed_executions": 445,
+    "status_distribution": {
+      "completed": 445,
+      "failed_execution": 15,
+      "failed_validation": 68,
+      "rejected_appropriately": 62,
+      "clarified": 10
+    },
+    "failure_distribution": {
+      "column_not_found": 68,
+      "unsupported_operation": 57,
+      "invalid_tool_args": 5,
+      "ambiguous_request": 10,
+      "empty_input": 1,
+      "non_numeric_data": 5,
+      "type_mismatch": 9
+    },
+    "supported_tasks_n": 520,
+    "supported_tasks_correct": 381,
+    "supported_tasks_incorrect": 139,
+    "supported_task_success_rate": 0.7326923076923076,
+    "appropriate_rejection_n": 60,
+    "appropriate_rejection_ok": 53,
+    "appropriate_clarification_n": 20,
+    "appropriate_clarification_ok": 10,
+    "false_rejection_count": 0,
+    "incorrect_clarification_count": 0,
+    "false_acceptance_count": 0,
+    "incompatible_reuse_count": 36,
+    "cache_hit_rate": 0.5677530017152659,
+    "skill_selection_rate": 0.0,
+    "procedural_coverage_direct": 0.1,
+    "conditional_skill_correctness": null,
+    "direct_execution_rate": 0.16923076923076924,
+    "slm_assisted_execution_rate": 0.0,
+    "fresh_planning_fallback_rate": 0.825,
+    "reliability": {
+      "invalid_request_acceptance": {
+        "numerator": 0,
+        "denominator": 0,
+        "rate": null,
+        "population": "invalid_requests"
+      },
+      "unsupported_request_acceptance": {
+        "numerator": 0,
+        "denominator": 60,
+        "rate": 0.0,
+        "population": "unsupported_requests"
+      },
+      "ambiguous_request_execution": {
+        "numerator": 0,
+        "denominator": 20,
+        "rate": 0.0,
+        "population": "ambiguous_requests"
+      },
+      "incompatible_selection": {
+        "numerator": 36,
+        "denominator": 520,
+        "rate": 0.06923076923076923,
+        "population": "supported_tasks"
+      },
+      "incompatible_execution": {
+        "numerator": 36,
+        "denominator": 520,
+        "rate": 0.06923076923076923,
+        "population": "supported_tasks"
+      },
+      "incorrect_procedural_output": {
+        "numerator": 139,
+        "denominator": 520,
+        "rate": 0.2673076923076923,
+        "population": "supported_tasks"
+      },
+      "compatible_selection_rejected_pre_exec": {
+        "numerator": 0,
+        "denominator": 520,
+        "rate": 0.0,
+        "population": "supported_tasks"
+      },
+      "false_rejection": {
+        "numerator": 0,
+        "denominator": 520,
+        "rate": 0.0,
+        "population": "supported_tasks"
+      },
+      "appropriate_fallback": {
+        "numerator": 375,
+        "denominator": 495,
+        "rate": 0.7575757575757576,
+        "population": "fallback_attempts"
+      },
+      "successful_direct_execution": {
+        "numerator": 52,
+        "denominator": 520,
+        "rate": 0.1,
+        "population": "supported_tasks"
+      },
+      "successful_slm_assisted_execution": {
+        "numerator": 0,
+        "denominator": 520,
+        "rate": 0.0,
+        "population": "supported_tasks"
+      }
+    },
+    "lifecycle": {
+      "total_attempts": 600,
+      "acquired_candidates_admitted": 0,
+      "acquired_candidates_duplicate": 0,
+      "acquired_candidates_rejected_verification": 0,
+      "acquired_candidates_rejected_synthesis": 0,
+      "reuse_events": 0,
+      "distinct_reused_skills": 0,
+      "reuse_counts_by_skill": {},
+      "direct_deterministic_executions": 88,
+      "slm_assisted_reuse_executions": 0,
+      "fresh_planning_fallbacks": 495,
+      "fresh_or_precheck_without_reuse": 17,
+      "attempt_partition_reconciled": true,
+      "supported_partition": {
+        "reuse_executed": 88,
+        "fresh_planning_fallback": 432,
+        "fresh_or_miss_or_precheck": 0,
+        "supported_total": 520
+      }
+    },
+    "calls": {
+      "planning": 495,
+      "repair": 118,
+      "binding": 0,
+      "binding_repair": 0,
+      "embedding": 583,
+      "acquisition": 0,
+      "verification": 0,
+      "other": 0,
+      "total_generative_calls": 613,
+      "total_model_api_calls": 1196
+    },
+    "tokens": {
+      "planning_input": 789639,
+      "planning_output": 46903,
+      "repair_input": 207864,
+      "repair_output": 11308,
+      "binding_input": 0,
+      "binding_output": 0,
+      "generative_input_total": 997503,
+      "generative_output_total": 58211,
+      "generative_combined_total": 1055714,
+      "embedding_input_tokens": 14886,
+      "embedding_tokens": 14886,
+      "embedding_tokens_note": "measured_api_embed_prompt_eval_count",
+      "input_total": 997503,
+      "output_total": 58211,
+      "combined_total": 1055714
+    },
+    "latency_ms": {
+      "e2e": {
+        "n": 600,
+        "median": 1910.787750000054,
+        "p25": 1612.8300000004856,
+        "p75": 2233.9796000001115,
+        "p95": 3754.90305000003
+      },
+      "planning": {
+        "n": 495,
+        "median": 1369.5306999998138,
+        "p25": 1141.1264499993194,
+        "p75": 1620.4110999988188,
+        "p95": 1844.3270100005975
+      },
+      "execution": {
+        "n": 445,
+        "median": 1.0383999997429783,
+        "p25": 0.9088000006158836,
+        "p75": 1.1544000008143485,
+        "p95": 2.766979998705162
+      }
+    },
+    "throughput_correct_per_s": 0.32827365790609925,
+    "resources": {
+      "tracked_cpu_time_total_s": 266.03125,
+      "block_tracked_cpu_time_total_s": 473.890625,
+      "system_cpu_pct_avg": 26.80595226683302,
+      "system_cpu_pct_peak": 95.6,
+      "process_cpu_pct_avg_1core": 47.10029195077413,
+      "ram_baseline_mb": 14606.346458333333,
+      "ram_avg_mb": 14608.270417363277,
+      "ram_peak_sampled_max_mb": 15285.6015625,
+      "ram_incremental_peak_max_mb": 782.03125,
+      "ram_available_min_mb": 191.95703125,
+      "swap_delta_total_mb": 414.83984375,
+      "gpu_util_pct_avg": 45.80129086983509,
+      "vram_avg_mb": 5697.281533165144,
+      "vram_peak_sampled_max_mb": 5725.3515625,
+      "model_loaded_after_last": true,
+      "block_gross_gpu_energy_j": 126181.65299999999,
+      "block_baseline_adjusted_gpu_energy_j": 105495.13175979047,
+      "storage_memory_db_bytes": 540672,
+      "storage_raw_log_bytes": 3997988
+    },
+    "correctness_normalized_efficiency": {
+      "gross_gpu_j_per_correct_task": 331.18544094488186,
+      "gross_gpu_j_note": null,
+      "cpu_s_per_correct_task": 0.698244750656168,
+      "cpu_s_note": null,
+      "tokens_per_correct_task": 2770.9028871391074,
+      "tokens_note": null
+    },
+    "acquisition_amortized_efficiency": {
+      "included": true,
+      "architecture_key": "b3_semantic_fallback",
+      "acquisition_tokens": 95483,
+      "derivation_embedding_calls": 0,
+      "derivation_embedding_tokens": 0,
+      "acquisition_gross_gpu_j": 11216.694,
+      "cumulative_tokens": 1151197,
+      "cumulative_gross_gpu_j": 137398.34699999998,
+      "amortized_tokens_per_correct": 3021.514435695538,
+      "amortized_gross_gpu_j_per_correct": 360.6255826771653,
+      "amortized_cpu_s_per_correct": 0.7493028215223098
+    }
+  },
+  "p8_e2_qwen3.5_4b_b4_rag": {
+    "run_dir": "C:\\Users\\Pro\\Desktop\\apiaslm-v1.1\\runs\\phase8_heldout\\e2_runs\\p8_e2_qwen3.5_4b_b4_rag",
+    "inference_origins": [
+      "real_ollama"
+    ],
+    "contains_mock_data": false,
+    "total_attempts": 600,
+    "completed_executions": 465,
+    "status_distribution": {
+      "completed": 465,
+      "failed_validation": 54,
+      "rejected_appropriately": 71,
+      "clarified": 10
+    },
+    "failure_distribution": {
+      "column_not_found": 53,
+      "unsupported_operation": 66,
+      "invalid_tool_args": 5,
+      "ambiguous_request": 10,
+      "type_mismatch": 1
+    },
+    "supported_tasks_n": 520,
+    "supported_tasks_correct": 455,
+    "supported_tasks_incorrect": 65,
+    "supported_task_success_rate": 0.875,
+    "appropriate_rejection_n": 60,
+    "appropriate_rejection_ok": 60,
+    "appropriate_clarification_n": 20,
+    "appropriate_clarification_ok": 10,
+    "false_rejection_count": 6,
+    "incorrect_clarification_count": 0,
+    "false_acceptance_count": 0,
+    "incompatible_reuse_count": 0,
+    "cache_hit_rate": null,
+    "skill_selection_rate": 0.0,
+    "procedural_coverage_direct": 0.0,
+    "conditional_skill_correctness": null,
+    "direct_execution_rate": 0.0,
+    "slm_assisted_execution_rate": 0.0,
+    "fresh_planning_fallback_rate": 0.0,
+    "reliability": {
+      "invalid_request_acceptance": {
+        "numerator": 0,
+        "denominator": 0,
+        "rate": null,
+        "population": "invalid_requests"
+      },
+      "unsupported_request_acceptance": {
+        "numerator": 0,
+        "denominator": 60,
+        "rate": 0.0,
+        "population": "unsupported_requests"
+      },
+      "ambiguous_request_execution": {
+        "numerator": 0,
+        "denominator": 20,
+        "rate": 0.0,
+        "population": "ambiguous_requests"
+      },
+      "incompatible_selection": {
+        "numerator": 0,
+        "denominator": 520,
+        "rate": 0.0,
+        "population": "supported_tasks"
+      },
+      "incompatible_execution": {
+        "numerator": 0,
+        "denominator": 520,
+        "rate": 0.0,
+        "population": "supported_tasks"
+      },
+      "incorrect_procedural_output": {
+        "numerator": 65,
+        "denominator": 520,
+        "rate": 0.125,
+        "population": "supported_tasks"
+      },
+      "compatible_selection_rejected_pre_exec": {
+        "numerator": 0,
+        "denominator": 520,
+        "rate": 0.0,
+        "population": "supported_tasks"
+      },
+      "false_rejection": {
+        "numerator": 6,
+        "denominator": 520,
+        "rate": 0.011538461538461539,
+        "population": "supported_tasks"
+      },
+      "appropriate_fallback": {
+        "numerator": 0,
+        "denominator": 0,
+        "rate": null,
+        "population": "fallback_attempts"
+      },
+      "successful_direct_execution": {
+        "numerator": 0,
+        "denominator": 520,
+        "rate": 0.0,
+        "population": "supported_tasks"
+      },
+      "successful_slm_assisted_execution": {
+        "numerator": 0,
+        "denominator": 520,
+        "rate": 0.0,
+        "population": "supported_tasks"
+      }
+    },
+    "lifecycle": {
+      "total_attempts": 600,
+      "acquired_candidates_admitted": 0,
+      "acquired_candidates_duplicate": 0,
+      "acquired_candidates_rejected_verification": 0,
+      "acquired_candidates_rejected_synthesis": 0,
+      "reuse_events": 0,
+      "distinct_reused_skills": 0,
+      "reuse_counts_by_skill": {},
+      "direct_deterministic_executions": 0,
+      "slm_assisted_reuse_executions": 0,
+      "fresh_planning_fallbacks": 0,
+      "fresh_or_precheck_without_reuse": 600,
+      "attempt_partition_reconciled": true,
+      "supported_partition": {
+        "reuse_executed": 0,
+        "fresh_planning_fallback": 0,
+        "fresh_or_miss_or_precheck": 520,
+        "supported_total": 520
+      }
+    },
+    "calls": {
+      "planning": 583,
+      "repair": 101,
+      "binding": 0,
+      "binding_repair": 0,
+      "embedding": 583,
+      "acquisition": 0,
+      "verification": 0,
+      "other": 0,
+      "total_generative_calls": 684,
+      "total_model_api_calls": 1267
+    },
+    "tokens": {
+      "planning_input": 1211974,
+      "planning_output": 54387,
+      "repair_input": 229698,
+      "repair_output": 9903,
+      "binding_input": 0,
+      "binding_output": 0,
+      "generative_input_total": 1441672,
+      "generative_output_total": 64290,
+      "generative_combined_total": 1505962,
+      "embedding_input_tokens": 14886,
+      "embedding_tokens": 14886,
+      "embedding_tokens_note": "measured_api_embed_prompt_eval_count",
+      "input_total": 1441672,
+      "output_total": 64290,
+      "combined_total": 1505962
+    },
+    "latency_ms": {
+      "e2e": {
+        "n": 600,
+        "median": 2020.5194500003927,
+        "p25": 1850.6047250002666,
+        "p75": 2316.024450000441,
+        "p95": 3957.2105799997184
+      },
+      "planning": {
+        "n": 583,
+        "median": 1454.3224000008195,
+        "p25": 1224.5373499999914,
+        "p75": 1662.5407499996072,
+        "p95": 1837.1721500001513
+      },
+      "execution": {
+        "n": 465,
+        "median": 1.0922999990725657,
+        "p25": 0.9792000000743428,
+        "p75": 1.1954999990848592,
+        "p95": 1.5223999998852369
+      }
+    },
+    "throughput_correct_per_s": 0.34795361586352547,
+    "resources": {
+      "tracked_cpu_time_total_s": 289.90625,
+      "block_tracked_cpu_time_total_s": 498.796875,
+      "system_cpu_pct_avg": 30.091231530414287,
+      "system_cpu_pct_peak": 97.8,
+      "process_cpu_pct_avg_1core": 31.92390664535559,
+      "ram_baseline_mb": 14471.6985546875,
+      "ram_avg_mb": 14471.527337018953,
+      "ram_peak_sampled_max_mb": 15087.47265625,
+      "ram_incremental_peak_max_mb": 527.21484375,
+      "ram_available_min_mb": 390.0859375,
+      "swap_delta_total_mb": 64.79296970367432,
+      "gpu_util_pct_avg": 52.87455701761431,
+      "vram_avg_mb": 5701.233698123383,
+      "vram_peak_sampled_max_mb": 5723.2890625,
+      "model_loaded_after_last": true,
+      "block_gross_gpu_energy_j": 149085.821,
+      "block_baseline_adjusted_gpu_energy_j": 127891.20293242182,
+      "storage_memory_db_bytes": 540672,
+      "storage_raw_log_bytes": 3874685
+    },
+    "correctness_normalized_efficiency": {
+      "gross_gpu_j_per_correct_task": 327.66114505494505,
+      "gross_gpu_j_note": null,
+      "cpu_s_per_correct_task": 0.6371565934065934,
+      "cpu_s_note": null,
+      "tokens_per_correct_task": 3309.8065934065935,
+      "tokens_note": null
+    },
+    "acquisition_amortized_efficiency": {
+      "included": true,
+      "architecture_key": "b4_rag_guidance",
+      "acquisition_tokens": 95483,
+      "derivation_embedding_calls": 0,
+      "derivation_embedding_tokens": 0,
+      "acquisition_gross_gpu_j": 11216.694,
+      "cumulative_tokens": 1601445,
+      "cumulative_gross_gpu_j": 160302.51499999998,
+      "amortized_tokens_per_correct": 3519.6593406593406,
+      "amortized_gross_gpu_j_per_correct": 352.31321978021975,
+      "amortized_cpu_s_per_correct": 0.6799107142857143
+    }
+  },
+  "p8_e2_qwen3.5_4b_b5_structural": {
+    "run_dir": "C:\\Users\\Pro\\Desktop\\apiaslm-v1.1\\runs\\phase8_heldout\\e2_runs\\p8_e2_qwen3.5_4b_b5_structural",
+    "inference_origins": [
+      "real_ollama"
+    ],
+    "contains_mock_data": false,
+    "total_attempts": 600,
+    "completed_executions": 444,
+    "status_distribution": {
+      "completed": 444,
+      "failed_execution": 15,
+      "failed_validation": 69,
+      "rejected_appropriately": 62,
+      "clarified": 10
+    },
+    "failure_distribution": {
+      "column_not_found": 68,
+      "unsupported_operation": 57,
+      "invalid_tool_args": 5,
+      "ambiguous_request": 10,
+      "type_mismatch": 11,
+      "non_numeric_data": 5
+    },
+    "supported_tasks_n": 520,
+    "supported_tasks_correct": 408,
+    "supported_tasks_incorrect": 112,
+    "supported_task_success_rate": 0.7846153846153846,
+    "appropriate_rejection_n": 60,
+    "appropriate_rejection_ok": 53,
+    "appropriate_clarification_n": 20,
+    "appropriate_clarification_ok": 10,
+    "false_rejection_count": 0,
+    "incorrect_clarification_count": 0,
+    "false_acceptance_count": 0,
+    "incompatible_reuse_count": 12,
+    "cache_hit_rate": 0.5383333333333333,
+    "skill_selection_rate": 0.6211538461538462,
+    "procedural_coverage_direct": 0.5980769230769231,
+    "conditional_skill_correctness": 0.9628482972136223,
+    "direct_execution_rate": 0.6211538461538462,
+    "slm_assisted_execution_rate": 0.0,
+    "fresh_planning_fallback_rate": 0.43333333333333335,
+    "reliability": {
+      "invalid_request_acceptance": {
+        "numerator": 0,
+        "denominator": 0,
+        "rate": null,
+        "population": "invalid_requests"
+      },
+      "unsupported_request_acceptance": {
+        "numerator": 0,
+        "denominator": 60,
+        "rate": 0.0,
+        "population": "unsupported_requests"
+      },
+      "ambiguous_request_execution": {
+        "numerator": 0,
+        "denominator": 20,
+        "rate": 0.0,
+        "population": "ambiguous_requests"
+      },
+      "incompatible_selection": {
+        "numerator": 12,
+        "denominator": 520,
+        "rate": 0.023076923076923078,
+        "population": "supported_tasks"
+      },
+      "incompatible_execution": {
+        "numerator": 12,
+        "denominator": 520,
+        "rate": 0.023076923076923078,
+        "population": "supported_tasks"
+      },
+      "incorrect_procedural_output": {
+        "numerator": 112,
+        "denominator": 520,
+        "rate": 0.2153846153846154,
+        "population": "supported_tasks"
+      },
+      "compatible_selection_rejected_pre_exec": {
+        "numerator": 0,
+        "denominator": 520,
+        "rate": 0.0,
+        "population": "supported_tasks"
+      },
+      "false_rejection": {
+        "numerator": 0,
+        "denominator": 520,
+        "rate": 0.0,
+        "population": "supported_tasks"
+      },
+      "appropriate_fallback": {
+        "numerator": 143,
+        "denominator": 260,
+        "rate": 0.55,
+        "population": "fallback_attempts"
+      },
+      "successful_direct_execution": {
+        "numerator": 311,
+        "denominator": 520,
+        "rate": 0.5980769230769231,
+        "population": "supported_tasks"
+      },
+      "successful_slm_assisted_execution": {
+        "numerator": 0,
+        "denominator": 520,
+        "rate": 0.0,
+        "population": "supported_tasks"
+      }
+    },
+    "lifecycle": {
+      "total_attempts": 600,
+      "acquired_candidates_admitted": 0,
+      "acquired_candidates_duplicate": 0,
+      "acquired_candidates_rejected_verification": 0,
+      "acquired_candidates_rejected_synthesis": 0,
+      "reuse_events": 323,
+      "distinct_reused_skills": 28,
+      "reuse_counts_by_skill": {
+        "sk_txt_search_b139595d": 14,
+        "sk_csv_sort_top_k_7b9d7d80": 17,
+        "sk_csv_filter_sort_first_bda42c06": 13,
+        "sk_csv_sort_first_4fe62729": 25,
+        "sk_csv_sort_top_k_52365c54": 6,
+        "sk_csv_group_mapping_2478f10e": 9,
+        "sk_csv_filter_aggregate_600a63a6": 6,
+        "sk_csv_normalize_first_0265b8f7": 16,
+        "sk_csv_aggregate_f686bf19": 6,
+        "sk_csv_sort_first_e6e7aad2": 21,
+        "sk_csv_aggregate_6d26f461": 26,
+        "sk_txt_search_63360245": 13,
+        "sk_csv_filter_aggregate_a27d4e88": 15,
+        "sk_csv_group_mapping_39ecd770": 15,
+        "sk_csv_aggregate_313cb3d8": 18,
+        "sk_csv_filter_group_mapping_61bc6e28": 6,
+        "sk_json_extract_path_725aaae0": 14,
+        "sk_csv_aggregate_f7a908e2": 9,
+        "sk_csv_filter_normalize_first_ea245bfa": 16,
+        "sk_txt_extract_kv_3072868e": 10,
+        "sk_csv_filter_aggregate_76a86e5f": 6,
+        "sk_csv_filter_aggregate_3b725ca3": 9,
+        "sk_csv_aggregate_a426ff7e": 6,
+        "sk_txt_stats_a257c198": 5,
+        "sk_csv_filter_sort_first_575c9514": 8,
+        "sk_csv_filter_group_mapping_2441d921": 9,
+        "sk_csv_aggregate_54f68040": 4,
+        "sk_csv_aggregate_b34a7840": 1
+      },
+      "direct_deterministic_executions": 323,
+      "slm_assisted_reuse_executions": 0,
+      "fresh_planning_fallbacks": 260,
+      "fresh_or_precheck_without_reuse": 17,
+      "attempt_partition_reconciled": true,
+      "supported_partition": {
+        "reuse_executed": 323,
+        "fresh_planning_fallback": 197,
+        "fresh_or_miss_or_precheck": 0,
+        "supported_total": 520
+      },
+      "db_total_skills": 30,
+      "db_unique_verified_skills": 30,
+      "db_rejected_skills": 0,
+      "db_quarantined_skills": 0,
+      "db_recorded_usage_events": 0,
+      "db_recorded_success_events": 0
+    },
+    "calls": {
+      "planning": 260,
+      "repair": 113,
+      "binding": 0,
+      "binding_repair": 0,
+      "embedding": 0,
+      "acquisition": 0,
+      "verification": 0,
+      "other": 0,
+      "total_generative_calls": 373,
+      "total_model_api_calls": 373
+    },
+    "tokens": {
+      "planning_input": 412687,
+      "planning_output": 25477,
+      "repair_input": 199351,
+      "repair_output": 10865,
+      "binding_input": 0,
+      "binding_output": 0,
+      "generative_input_total": 612038,
+      "generative_output_total": 36342,
+      "generative_combined_total": 648380,
+      "embedding_input_tokens": 0,
+      "embedding_tokens": 0,
+      "embedding_tokens_note": "zero_embedding_calls",
+      "input_total": 612038,
+      "output_total": 36342,
+      "combined_total": 648380
+    },
+    "latency_ms": {
+      "e2e": {
+        "n": 600,
+        "median": 369.44080000012036,
+        "p25": 353.8673750003909,
+        "p75": 1982.3392749999584,
+        "p95": 3574.4493150008566
+      },
+      "planning": {
+        "n": 260,
+        "median": 1377.9975999996168,
+        "p25": 1119.2600999997921,
+        "p75": 1675.4319000001487,
+        "p95": 1887.2994649997054
+      },
+      "execution": {
+        "n": 444,
+        "median": 0.7716000000073109,
+        "p25": 0.6537249987559335,
+        "p75": 1.0095749998981773,
+        "p95": 3.1587049997142453
+      }
+    },
+    "throughput_correct_per_s": 0.5626286964533895,
+    "resources": {
+      "tracked_cpu_time_total_s": 101.65625,
+      "block_tracked_cpu_time_total_s": 309.734375,
+      "system_cpu_pct_avg": 26.434312473117515,
+      "system_cpu_pct_peak": 92.3,
+      "process_cpu_pct_avg_1core": 73.49457336173624,
+      "ram_baseline_mb": 14481.951569010416,
+      "ram_avg_mb": 14485.344415738793,
+      "ram_peak_sampled_max_mb": 15013.05078125,
+      "ram_incremental_peak_max_mb": 463.33203125,
+      "ram_available_min_mb": 464.5078125,
+      "swap_delta_total_mb": 82.9609375,
+      "gpu_util_pct_avg": 35.260390217930535,
+      "vram_avg_mb": 5703.145483461587,
+      "vram_peak_sampled_max_mb": 5727.4140625,
+      "model_loaded_after_last": true,
+      "block_gross_gpu_energy_j": 77443.72499999999,
+      "block_baseline_adjusted_gpu_energy_j": 63565.25492561992,
+      "storage_memory_db_bytes": 548864,
+      "storage_raw_log_bytes": 4022808
+    },
+    "correctness_normalized_efficiency": {
+      "gross_gpu_j_per_correct_task": 189.81305147058822,
+      "gross_gpu_j_note": null,
+      "cpu_s_per_correct_task": 0.24915747549019607,
+      "cpu_s_note": null,
+      "tokens_per_correct_task": 1589.1666666666667,
+      "tokens_note": null
+    },
+    "acquisition_amortized_efficiency": {
+      "included": true,
+      "architecture_key": "b5_structural",
+      "acquisition_tokens": 95483,
+      "derivation_embedding_calls": 0,
+      "derivation_embedding_tokens": 0,
+      "acquisition_gross_gpu_j": 11216.694,
+      "cumulative_tokens": 743863,
+      "cumulative_gross_gpu_j": 88660.419,
+      "amortized_tokens_per_correct": 1823.1936274509803,
+      "amortized_gross_gpu_j_per_correct": 217.30494852941175,
+      "amortized_cpu_s_per_correct": 0.29683670343137253
+    }
+  },
+  "p8_e2_qwen3.5_9b_b2_strict": {
+    "run_dir": "C:\\Users\\Pro\\Desktop\\apiaslm-v1.1\\runs\\phase8_heldout\\e2_runs\\p8_e2_qwen3.5_9b_b2_strict",
+    "inference_origins": [
+      "real_ollama"
+    ],
+    "contains_mock_data": false,
+    "total_attempts": 600,
+    "completed_executions": 46,
+    "status_distribution": {
+      "failed_cache_miss": 537,
+      "rejected_appropriately": 17,
+      "completed": 46
+    },
+    "failure_distribution": {
+      "cache_miss": 537,
+      "unsupported_operation": 12,
+      "invalid_tool_args": 5
+    },
+    "supported_tasks_n": 520,
+    "supported_tasks_correct": 46,
+    "supported_tasks_incorrect": 474,
+    "supported_task_success_rate": 0.08846153846153847,
+    "appropriate_rejection_n": 60,
+    "appropriate_rejection_ok": 17,
+    "appropriate_clarification_n": 20,
+    "appropriate_clarification_ok": 0,
+    "false_rejection_count": 0,
+    "incorrect_clarification_count": 0,
+    "false_acceptance_count": 0,
+    "incompatible_reuse_count": 0,
+    "cache_hit_rate": 0.07890222984562607,
+    "skill_selection_rate": 0.0,
+    "procedural_coverage_direct": 0.08846153846153847,
+    "conditional_skill_correctness": null,
+    "direct_execution_rate": 0.08846153846153847,
+    "slm_assisted_execution_rate": 0.0,
+    "fresh_planning_fallback_rate": 0.0,
+    "reliability": {
+      "invalid_request_acceptance": {
+        "numerator": 0,
+        "denominator": 0,
+        "rate": null,
+        "population": "invalid_requests"
+      },
+      "unsupported_request_acceptance": {
+        "numerator": 0,
+        "denominator": 60,
+        "rate": 0.0,
+        "population": "unsupported_requests"
+      },
+      "ambiguous_request_execution": {
+        "numerator": 0,
+        "denominator": 20,
+        "rate": 0.0,
+        "population": "ambiguous_requests"
+      },
+      "incompatible_selection": {
+        "numerator": 0,
+        "denominator": 520,
+        "rate": 0.0,
+        "population": "supported_tasks"
+      },
+      "incompatible_execution": {
+        "numerator": 0,
+        "denominator": 520,
+        "rate": 0.0,
+        "population": "supported_tasks"
+      },
+      "incorrect_procedural_output": {
+        "numerator": 474,
+        "denominator": 520,
+        "rate": 0.9115384615384615,
+        "population": "supported_tasks"
+      },
+      "compatible_selection_rejected_pre_exec": {
+        "numerator": 0,
+        "denominator": 520,
+        "rate": 0.0,
+        "population": "supported_tasks"
+      },
+      "false_rejection": {
+        "numerator": 0,
+        "denominator": 520,
+        "rate": 0.0,
+        "population": "supported_tasks"
+      },
+      "appropriate_fallback": {
+        "numerator": 0,
+        "denominator": 0,
+        "rate": null,
+        "population": "fallback_attempts"
+      },
+      "successful_direct_execution": {
+        "numerator": 46,
+        "denominator": 520,
+        "rate": 0.08846153846153847,
+        "population": "supported_tasks"
+      },
+      "successful_slm_assisted_execution": {
+        "numerator": 0,
+        "denominator": 520,
+        "rate": 0.0,
+        "population": "supported_tasks"
+      }
+    },
+    "lifecycle": {
+      "total_attempts": 600,
+      "acquired_candidates_admitted": 0,
+      "acquired_candidates_duplicate": 0,
+      "acquired_candidates_rejected_verification": 0,
+      "acquired_candidates_rejected_synthesis": 0,
+      "reuse_events": 0,
+      "distinct_reused_skills": 0,
+      "reuse_counts_by_skill": {},
+      "direct_deterministic_executions": 46,
+      "slm_assisted_reuse_executions": 0,
+      "fresh_planning_fallbacks": 0,
+      "fresh_or_precheck_without_reuse": 554,
+      "attempt_partition_reconciled": true,
+      "supported_partition": {
+        "reuse_executed": 46,
+        "fresh_planning_fallback": 0,
+        "fresh_or_miss_or_precheck": 474,
+        "supported_total": 520
+      }
+    },
+    "calls": {
+      "planning": 0,
+      "repair": 0,
+      "binding": 0,
+      "binding_repair": 0,
+      "embedding": 0,
+      "acquisition": 0,
+      "verification": 0,
+      "other": 0,
+      "total_generative_calls": 0,
+      "total_model_api_calls": 0
+    },
+    "tokens": {
+      "planning_input": 0,
+      "planning_output": 0,
+      "repair_input": 0,
+      "repair_output": 0,
+      "binding_input": 0,
+      "binding_output": 0,
+      "generative_input_total": 0,
+      "generative_output_total": 0,
+      "generative_combined_total": 0,
+      "embedding_input_tokens": 0,
+      "embedding_tokens": 0,
+      "embedding_tokens_note": "zero_embedding_calls",
+      "input_total": 0,
+      "output_total": 0,
+      "combined_total": 0
+    },
+    "latency_ms": {
+      "e2e": {
+        "n": 600,
+        "median": 351.93789999993896,
+        "p25": 344.62662500027363,
+        "p75": 359.94340000070224,
+        "p95": 374.9201600005108
+      },
+      "planning": {
+        "n": 0,
+        "median": null,
+        "p25": null,
+        "p75": null,
+        "p95": null
+      },
+      "execution": {
+        "n": 46,
+        "median": 0.7897999994384008,
+        "p25": 0.7159249989854288,
+        "p75": 0.8498750003127498,
+        "p95": 0.9407750007994764
+      }
+    },
+    "throughput_correct_per_s": 0.21717754242519466,
+    "resources": {
+      "tracked_cpu_time_total_s": 7.71875,
+      "block_tracked_cpu_time_total_s": 211.078125,
+      "system_cpu_pct_avg": 22.171166666666668,
+      "system_cpu_pct_peak": 26.6,
+      "process_cpu_pct_avg_1core": 156.73644923938488,
+      "ram_baseline_mb": 5440.683795572917,
+      "ram_avg_mb": 5445.696282552083,
+      "ram_peak_sampled_max_mb": 5717.953125,
+      "ram_incremental_peak_max_mb": 59.625,
+      "ram_available_min_mb": 9759.60546875,
+      "swap_delta_total_mb": 0.0,
+      "gpu_util_pct_avg": 2.223333333333333,
+      "vram_avg_mb": 1378.4011458333334,
+      "vram_peak_sampled_max_mb": 1396.90625,
+      "model_loaded_after_last": false,
+      "block_gross_gpu_energy_j": 3295.33,
+      "block_baseline_adjusted_gpu_energy_j": -481.15215599093733,
+      "storage_memory_db_bytes": 667648,
+      "storage_raw_log_bytes": 3141954
+    },
+    "correctness_normalized_efficiency": {
+      "gross_gpu_j_per_correct_task": 71.63760869565218,
+      "gross_gpu_j_note": null,
+      "cpu_s_per_correct_task": 0.16779891304347827,
+      "cpu_s_note": null,
+      "tokens_per_correct_task": 0.0,
+      "tokens_note": null
+    },
+    "acquisition_amortized_efficiency": {
+      "included": true,
+      "architecture_key": "b2_exact_strict",
+      "acquisition_tokens": 87744,
+      "derivation_embedding_calls": 0,
+      "derivation_embedding_tokens": 0,
+      "acquisition_gross_gpu_j": 20970.931,
+      "cumulative_tokens": 87744,
+      "cumulative_gross_gpu_j": 24266.261,
+      "amortized_tokens_per_correct": 1907.4782608695652,
+      "amortized_gross_gpu_j_per_correct": 527.5274130434782,
+      "amortized_cpu_s_per_correct": 0.5791440217391305
+    }
+  },
+  "p8_e2_qwen3.5_9b_b2_fallback": {
+    "run_dir": "C:\\Users\\Pro\\Desktop\\apiaslm-v1.1\\runs\\phase8_heldout\\e2_runs\\p8_e2_qwen3.5_9b_b2_fallback",
+    "inference_origins": [
+      "real_ollama"
+    ],
+    "contains_mock_data": false,
+    "total_attempts": 600,
+    "completed_executions": 470,
+    "status_distribution": {
+      "failed_validation": 56,
+      "completed": 470,
+      "rejected_appropriately": 65,
+      "clarified": 9
+    },
+    "failure_distribution": {
+      "invalid_tool_args": 27,
+      "unsupported_operation": 60,
+      "type_mismatch": 10,
+      "column_not_found": 22,
+      "ambiguous_request": 10,
+      "key_not_found": 1
+    },
+    "supported_tasks_n": 520,
+    "supported_tasks_correct": 459,
+    "supported_tasks_incorrect": 61,
+    "supported_task_success_rate": 0.8826923076923077,
+    "appropriate_rejection_n": 60,
+    "appropriate_rejection_ok": 60,
+    "appropriate_clarification_n": 20,
+    "appropriate_clarification_ok": 9,
+    "false_rejection_count": 0,
+    "incorrect_clarification_count": 0,
+    "false_acceptance_count": 0,
+    "incompatible_reuse_count": 0,
+    "cache_hit_rate": 0.07890222984562607,
+    "skill_selection_rate": 0.0,
+    "procedural_coverage_direct": 0.08846153846153847,
+    "conditional_skill_correctness": null,
+    "direct_execution_rate": 0.08846153846153847,
+    "slm_assisted_execution_rate": 0.0,
+    "fresh_planning_fallback_rate": 0.895,
+    "reliability": {
+      "invalid_request_acceptance": {
+        "numerator": 0,
+        "denominator": 0,
+        "rate": null,
+        "population": "invalid_requests"
+      },
+      "unsupported_request_acceptance": {
+        "numerator": 0,
+        "denominator": 60,
+        "rate": 0.0,
+        "population": "unsupported_requests"
+      },
+      "ambiguous_request_execution": {
+        "numerator": 0,
+        "denominator": 20,
+        "rate": 0.0,
+        "population": "ambiguous_requests"
+      },
+      "incompatible_selection": {
+        "numerator": 0,
+        "denominator": 520,
+        "rate": 0.0,
+        "population": "supported_tasks"
+      },
+      "incompatible_execution": {
+        "numerator": 0,
+        "denominator": 520,
+        "rate": 0.0,
+        "population": "supported_tasks"
+      },
+      "incorrect_procedural_output": {
+        "numerator": 61,
+        "denominator": 520,
+        "rate": 0.11730769230769231,
+        "population": "supported_tasks"
+      },
+      "compatible_selection_rejected_pre_exec": {
+        "numerator": 0,
+        "denominator": 520,
+        "rate": 0.0,
+        "population": "supported_tasks"
+      },
+      "false_rejection": {
+        "numerator": 0,
+        "denominator": 520,
+        "rate": 0.0,
+        "population": "supported_tasks"
+      },
+      "appropriate_fallback": {
+        "numerator": 465,
+        "denominator": 537,
+        "rate": 0.8659217877094972,
+        "population": "fallback_attempts"
+      },
+      "successful_direct_execution": {
+        "numerator": 46,
+        "denominator": 520,
+        "rate": 0.08846153846153847,
+        "population": "supported_tasks"
+      },
+      "successful_slm_assisted_execution": {
+        "numerator": 0,
+        "denominator": 520,
+        "rate": 0.0,
+        "population": "supported_tasks"
+      }
+    },
+    "lifecycle": {
+      "total_attempts": 600,
+      "acquired_candidates_admitted": 0,
+      "acquired_candidates_duplicate": 0,
+      "acquired_candidates_rejected_verification": 0,
+      "acquired_candidates_rejected_synthesis": 0,
+      "reuse_events": 0,
+      "distinct_reused_skills": 0,
+      "reuse_counts_by_skill": {},
+      "direct_deterministic_executions": 46,
+      "slm_assisted_reuse_executions": 0,
+      "fresh_planning_fallbacks": 537,
+      "fresh_or_precheck_without_reuse": 17,
+      "attempt_partition_reconciled": true,
+      "supported_partition": {
+        "reuse_executed": 46,
+        "fresh_planning_fallback": 474,
+        "fresh_or_miss_or_precheck": 0,
+        "supported_total": 520
+      }
+    },
+    "calls": {
+      "planning": 537,
+      "repair": 102,
+      "binding": 0,
+      "binding_repair": 0,
+      "embedding": 0,
+      "acquisition": 0,
+      "verification": 0,
+      "other": 0,
+      "total_generative_calls": 639,
+      "total_model_api_calls": 639
+    },
+    "tokens": {
+      "planning_input": 853441,
+      "planning_output": 78141,
+      "repair_input": 178987,
+      "repair_output": 12247,
+      "binding_input": 0,
+      "binding_output": 0,
+      "generative_input_total": 1032428,
+      "generative_output_total": 90388,
+      "generative_combined_total": 1122816,
+      "embedding_input_tokens": 0,
+      "embedding_tokens": 0,
+      "embedding_tokens_note": "zero_embedding_calls",
+      "input_total": 1032428,
+      "output_total": 90388,
+      "combined_total": 1122816
+    },
+    "latency_ms": {
+      "e2e": {
+        "n": 600,
+        "median": 3428.758250000101,
+        "p25": 2660.103674999391,
+        "p75": 4164.033500002006,
+        "p95": 4992.0686500002375
+      },
+      "planning": {
+        "n": 537,
+        "median": 2953.3614000029047,
+        "p25": 2345.2964999996766,
+        "p75": 3195.2997999978834,
+        "p95": 4236.305760000687
+      },
+      "execution": {
+        "n": 470,
+        "median": 1.0816499998327345,
+        "p25": 0.9416000020792126,
+        "p75": 1.2039500002174464,
+        "p95": 1.3734999997723205
+      }
+    },
+    "throughput_correct_per_s": 0.23194772149285728,
+    "resources": {
+      "tracked_cpu_time_total_s": 217.84375,
+      "block_tracked_cpu_time_total_s": 425.921875,
+      "system_cpu_pct_avg": 22.825899263178766,
+      "system_cpu_pct_peak": 97.8,
+      "process_cpu_pct_avg_1core": 26.539064542741265,
+      "ram_baseline_mb": 14195.41474609375,
+      "ram_avg_mb": 14215.094918772464,
+      "ram_peak_sampled_max_mb": 15120.6015625,
+      "ram_incremental_peak_max_mb": 1710.62109375,
+      "ram_available_min_mb": 356.95703125,
+      "swap_delta_total_mb": 191.8671875,
+      "gpu_util_pct_avg": 72.18198376933987,
+      "vram_avg_mb": 7747.214273100374,
+      "vram_peak_sampled_max_mb": 7775.56640625,
+      "model_loaded_after_last": true,
+      "block_gross_gpu_energy_j": 281498.515,
+      "block_baseline_adjusted_gpu_energy_j": 256536.34244676083,
+      "storage_memory_db_bytes": 667648,
+      "storage_raw_log_bytes": 3852155
+    },
+    "correctness_normalized_efficiency": {
+      "gross_gpu_j_per_correct_task": 613.2865250544662,
+      "gross_gpu_j_note": null,
+      "cpu_s_per_correct_task": 0.4746051198257081,
+      "cpu_s_note": null,
+      "tokens_per_correct_task": 2446.222222222222,
+      "tokens_note": null
+    },
+    "acquisition_amortized_efficiency": {
+      "included": true,
+      "architecture_key": "b2_exact_fallback",
+      "acquisition_tokens": 87744,
+      "derivation_embedding_calls": 0,
+      "derivation_embedding_tokens": 0,
+      "acquisition_gross_gpu_j": 20970.931,
+      "cumulative_tokens": 1210560,
+      "cumulative_gross_gpu_j": 302469.446,
+      "amortized_tokens_per_correct": 2637.3856209150326,
+      "amortized_gross_gpu_j_per_correct": 658.9748278867103,
+      "amortized_cpu_s_per_correct": 0.5158292483660131
+    }
+  },
+  "p8_e2_qwen3.5_9b_b3_semantic": {
+    "run_dir": "C:\\Users\\Pro\\Desktop\\apiaslm-v1.1\\runs\\phase8_heldout\\e2_runs\\p8_e2_qwen3.5_9b_b3_semantic",
+    "inference_origins": [
+      "real_ollama"
+    ],
+    "contains_mock_data": false,
+    "total_attempts": 600,
+    "completed_executions": 492,
+    "status_distribution": {
+      "completed": 492,
+      "rejected_appropriately": 65,
+      "failed_validation": 34,
+      "clarified": 9
+    },
+    "failure_distribution": {
+      "unsupported_operation": 60,
+      "type_mismatch": 10,
+      "invalid_tool_args": 5,
+      "column_not_found": 22,
+      "ambiguous_request": 10,
+      "key_not_found": 1
+    },
+    "supported_tasks_n": 520,
+    "supported_tasks_correct": 448,
+    "supported_tasks_incorrect": 72,
+    "supported_task_success_rate": 0.8615384615384616,
+    "appropriate_rejection_n": 60,
+    "appropriate_rejection_ok": 60,
+    "appropriate_clarification_n": 20,
+    "appropriate_clarification_ok": 9,
+    "false_rejection_count": 0,
+    "incorrect_clarification_count": 0,
+    "false_acceptance_count": 0,
+    "incompatible_reuse_count": 33,
+    "cache_hit_rate": 0.5986277873070326,
+    "skill_selection_rate": 0.0,
+    "procedural_coverage_direct": 0.11730769230769231,
+    "conditional_skill_correctness": null,
+    "direct_execution_rate": 0.18076923076923077,
+    "slm_assisted_execution_rate": 0.0,
+    "fresh_planning_fallback_rate": 0.815,
+    "reliability": {
+      "invalid_request_acceptance": {
+        "numerator": 0,
+        "denominator": 0,
+        "rate": null,
+        "population": "invalid_requests"
+      },
+      "unsupported_request_acceptance": {
+        "numerator": 0,
+        "denominator": 60,
+        "rate": 0.0,
+        "population": "unsupported_requests"
+      },
+      "ambiguous_request_execution": {
+        "numerator": 0,
+        "denominator": 20,
+        "rate": 0.0,
+        "population": "ambiguous_requests"
+      },
+      "incompatible_selection": {
+        "numerator": 33,
+        "denominator": 520,
+        "rate": 0.06346153846153846,
+        "population": "supported_tasks"
+      },
+      "incompatible_execution": {
+        "numerator": 33,
+        "denominator": 520,
+        "rate": 0.06346153846153846,
+        "population": "supported_tasks"
+      },
+      "incorrect_procedural_output": {
+        "numerator": 72,
+        "denominator": 520,
+        "rate": 0.13846153846153847,
+        "population": "supported_tasks"
+      },
+      "compatible_selection_rejected_pre_exec": {
+        "numerator": 0,
+        "denominator": 520,
+        "rate": 0.0,
+        "population": "supported_tasks"
+      },
+      "false_rejection": {
+        "numerator": 0,
+        "denominator": 520,
+        "rate": 0.0,
+        "population": "supported_tasks"
+      },
+      "appropriate_fallback": {
+        "numerator": 439,
+        "denominator": 489,
+        "rate": 0.8977505112474438,
+        "population": "fallback_attempts"
+      },
+      "successful_direct_execution": {
+        "numerator": 61,
+        "denominator": 520,
+        "rate": 0.11730769230769231,
+        "population": "supported_tasks"
+      },
+      "successful_slm_assisted_execution": {
+        "numerator": 0,
+        "denominator": 520,
+        "rate": 0.0,
+        "population": "supported_tasks"
+      }
+    },
+    "lifecycle": {
+      "total_attempts": 600,
+      "acquired_candidates_admitted": 0,
+      "acquired_candidates_duplicate": 0,
+      "acquired_candidates_rejected_verification": 0,
+      "acquired_candidates_rejected_synthesis": 0,
+      "reuse_events": 0,
+      "distinct_reused_skills": 0,
+      "reuse_counts_by_skill": {},
+      "direct_deterministic_executions": 94,
+      "slm_assisted_reuse_executions": 0,
+      "fresh_planning_fallbacks": 489,
+      "fresh_or_precheck_without_reuse": 17,
+      "attempt_partition_reconciled": true,
+      "supported_partition": {
+        "reuse_executed": 94,
+        "fresh_planning_fallback": 426,
+        "fresh_or_miss_or_precheck": 0,
+        "supported_total": 520
+      }
+    },
+    "calls": {
+      "planning": 489,
+      "repair": 80,
+      "binding": 0,
+      "binding_repair": 0,
+      "embedding": 583,
+      "acquisition": 0,
+      "verification": 0,
+      "other": 0,
+      "total_generative_calls": 569,
+      "total_model_api_calls": 1152
+    },
+    "tokens": {
+      "planning_input": 780142,
+      "planning_output": 74874,
+      "repair_input": 143179,
+      "repair_output": 9776,
+      "binding_input": 0,
+      "binding_output": 0,
+      "generative_input_total": 923321,
+      "generative_output_total": 84650,
+      "generative_combined_total": 1007971,
+      "embedding_input_tokens": 14886,
+      "embedding_tokens": 14886,
+      "embedding_tokens_note": "measured_api_embed_prompt_eval_count",
+      "input_total": 923321,
+      "output_total": 84650,
+      "combined_total": 1007971
+    },
+    "latency_ms": {
+      "e2e": {
+        "n": 600,
+        "median": 3534.4366499994067,
+        "p25": 2595.1318000006722,
+        "p75": 4345.154699998602,
+        "p95": 5176.503814999523
+      },
+      "planning": {
+        "n": 489,
+        "median": 2993.0826000017987,
+        "p25": 2380.755300000601,
+        "p75": 3545.8663999997952,
+        "p95": 4254.261779999069
+      },
+      "execution": {
+        "n": 492,
+        "median": 1.0843999989447184,
+        "p25": 0.8997000004455913,
+        "p75": 1.216924999425828,
+        "p95": 1.9365299991477465
+      }
+    },
+    "throughput_correct_per_s": 0.22819179084866995,
+    "resources": {
+      "tracked_cpu_time_total_s": 303.984375,
+      "block_tracked_cpu_time_total_s": 510.984375,
+      "system_cpu_pct_avg": 22.979225158087626,
+      "system_cpu_pct_peak": 97.7,
+      "process_cpu_pct_avg_1core": 35.09765498931202,
+      "ram_baseline_mb": 14592.393072916666,
+      "ram_avg_mb": 14606.54749703637,
+      "ram_peak_sampled_max_mb": 15466.875,
+      "ram_incremental_peak_max_mb": 593.03125,
+      "ram_available_min_mb": 10.68359375,
+      "swap_delta_total_mb": -934.3203125,
+      "gpu_util_pct_avg": 62.36036184200475,
+      "vram_avg_mb": 8292.783883720167,
+      "vram_peak_sampled_max_mb": 8319.2265625,
+      "model_loaded_after_last": true,
+      "block_gross_gpu_energy_j": 266465.80700000003,
+      "block_baseline_adjusted_gpu_energy_j": 233017.01641832205,
+      "storage_memory_db_bytes": 667648,
+      "storage_raw_log_bytes": 4048150
+    },
+    "correctness_normalized_efficiency": {
+      "gross_gpu_j_per_correct_task": 594.7897477678572,
+      "gross_gpu_j_note": null,
+      "cpu_s_per_correct_task": 0.6785365513392857,
+      "cpu_s_note": null,
+      "tokens_per_correct_task": 2249.9352678571427,
+      "tokens_note": null
+    },
+    "acquisition_amortized_efficiency": {
+      "included": true,
+      "architecture_key": "b3_semantic_fallback",
+      "acquisition_tokens": 87744,
+      "derivation_embedding_calls": 0,
+      "derivation_embedding_tokens": 0,
+      "acquisition_gross_gpu_j": 20970.931,
+      "cumulative_tokens": 1095715,
+      "cumulative_gross_gpu_j": 287436.738,
+      "amortized_tokens_per_correct": 2445.792410714286,
+      "amortized_gross_gpu_j_per_correct": 641.5998616071429,
+      "amortized_cpu_s_per_correct": 0.7207728794642857
+    }
+  },
+  "p8_e2_qwen3.5_9b_b4_rag": {
+    "run_dir": "C:\\Users\\Pro\\Desktop\\apiaslm-v1.1\\runs\\phase8_heldout\\e2_runs\\p8_e2_qwen3.5_9b_b4_rag",
+    "inference_origins": [
+      "real_ollama"
+    ],
+    "contains_mock_data": false,
+    "total_attempts": 600,
+    "completed_executions": 514,
+    "status_distribution": {
+      "completed": 514,
+      "rejected_appropriately": 64,
+      "clarified": 10,
+      "failed_validation": 12
+    },
+    "failure_distribution": {
+      "unsupported_operation": 59,
+      "invalid_tool_args": 5,
+      "ambiguous_request": 10,
+      "column_not_found": 12
+    },
+    "supported_tasks_n": 520,
+    "supported_tasks_correct": 500,
+    "supported_tasks_incorrect": 20,
+    "supported_task_success_rate": 0.9615384615384616,
+    "appropriate_rejection_n": 60,
+    "appropriate_rejection_ok": 54,
+    "appropriate_clarification_n": 20,
+    "appropriate_clarification_ok": 10,
+    "false_rejection_count": 0,
+    "incorrect_clarification_count": 0,
+    "false_acceptance_count": 6,
+    "incompatible_reuse_count": 0,
+    "cache_hit_rate": null,
+    "skill_selection_rate": 0.0,
+    "procedural_coverage_direct": 0.0,
+    "conditional_skill_correctness": null,
+    "direct_execution_rate": 0.0,
+    "slm_assisted_execution_rate": 0.0,
+    "fresh_planning_fallback_rate": 0.0,
+    "reliability": {
+      "invalid_request_acceptance": {
+        "numerator": 0,
+        "denominator": 0,
+        "rate": null,
+        "population": "invalid_requests"
+      },
+      "unsupported_request_acceptance": {
+        "numerator": 6,
+        "denominator": 60,
+        "rate": 0.1,
+        "population": "unsupported_requests"
+      },
+      "ambiguous_request_execution": {
+        "numerator": 0,
+        "denominator": 20,
+        "rate": 0.0,
+        "population": "ambiguous_requests"
+      },
+      "incompatible_selection": {
+        "numerator": 0,
+        "denominator": 520,
+        "rate": 0.0,
+        "population": "supported_tasks"
+      },
+      "incompatible_execution": {
+        "numerator": 0,
+        "denominator": 520,
+        "rate": 0.0,
+        "population": "supported_tasks"
+      },
+      "incorrect_procedural_output": {
+        "numerator": 20,
+        "denominator": 520,
+        "rate": 0.038461538461538464,
+        "population": "supported_tasks"
+      },
+      "compatible_selection_rejected_pre_exec": {
+        "numerator": 0,
+        "denominator": 520,
+        "rate": 0.0,
+        "population": "supported_tasks"
+      },
+      "false_rejection": {
+        "numerator": 0,
+        "denominator": 520,
+        "rate": 0.0,
+        "population": "supported_tasks"
+      },
+      "appropriate_fallback": {
+        "numerator": 0,
+        "denominator": 0,
+        "rate": null,
+        "population": "fallback_attempts"
+      },
+      "successful_direct_execution": {
+        "numerator": 0,
+        "denominator": 520,
+        "rate": 0.0,
+        "population": "supported_tasks"
+      },
+      "successful_slm_assisted_execution": {
+        "numerator": 0,
+        "denominator": 520,
+        "rate": 0.0,
+        "population": "supported_tasks"
+      }
+    },
+    "lifecycle": {
+      "total_attempts": 600,
+      "acquired_candidates_admitted": 0,
+      "acquired_candidates_duplicate": 0,
+      "acquired_candidates_rejected_verification": 0,
+      "acquired_candidates_rejected_synthesis": 0,
+      "reuse_events": 0,
+      "distinct_reused_skills": 0,
+      "reuse_counts_by_skill": {},
+      "direct_deterministic_executions": 0,
+      "slm_assisted_reuse_executions": 0,
+      "fresh_planning_fallbacks": 0,
+      "fresh_or_precheck_without_reuse": 600,
+      "attempt_partition_reconciled": true,
+      "supported_partition": {
+        "reuse_executed": 0,
+        "fresh_planning_fallback": 0,
+        "fresh_or_miss_or_precheck": 520,
+        "supported_total": 520
+      }
+    },
+    "calls": {
+      "planning": 583,
+      "repair": 63,
+      "binding": 0,
+      "binding_repair": 0,
+      "embedding": 583,
+      "acquisition": 0,
+      "verification": 0,
+      "other": 0,
+      "total_generative_calls": 646,
+      "total_model_api_calls": 1229
+    },
+    "tokens": {
+      "planning_input": 1221276,
+      "planning_output": 76659,
+      "repair_input": 141396,
+      "repair_output": 5510,
+      "binding_input": 0,
+      "binding_output": 0,
+      "generative_input_total": 1362672,
+      "generative_output_total": 82169,
+      "generative_combined_total": 1444841,
+      "embedding_input_tokens": 14886,
+      "embedding_tokens": 14886,
+      "embedding_tokens_note": "measured_api_embed_prompt_eval_count",
+      "input_total": 1362672,
+      "output_total": 82169,
+      "combined_total": 1444841
+    },
+    "latency_ms": {
+      "e2e": {
+        "n": 600,
+        "median": 3348.9480999996886,
+        "p25": 2844.039249999696,
+        "p75": 3867.0965250021254,
+        "p95": 4931.42687999989
+      },
+      "planning": {
+        "n": 583,
+        "median": 2645.808599998418,
+        "p25": 2308.414900000571,
+        "p75": 3257.009699998889,
+        "p95": 4090.828080000938
+      },
+      "execution": {
+        "n": 514,
+        "median": 1.0823499997059116,
+        "p25": 0.9744999997565174,
+        "p75": 1.218624999637541,
+        "p95": 1.4828099994701915
+      }
+    },
+    "throughput_correct_per_s": 0.24154998915903497,
+    "resources": {
+      "tracked_cpu_time_total_s": 311.703125,
+      "block_tracked_cpu_time_total_s": 518.453125,
+      "system_cpu_pct_avg": 26.125684753749088,
+      "system_cpu_pct_peak": 94.7,
+      "process_cpu_pct_avg_1core": 26.245343206480243,
+      "ram_baseline_mb": 14466.6376953125,
+      "ram_avg_mb": 14490.873072482937,
+      "ram_peak_sampled_max_mb": 15164.01953125,
+      "ram_incremental_peak_max_mb": 647.54296875,
+      "ram_available_min_mb": 313.5390625,
+      "swap_delta_total_mb": 19.0390625,
+      "gpu_util_pct_avg": 70.05761490014146,
+      "vram_avg_mb": 8297.194343198094,
+      "vram_peak_sampled_max_mb": 8322.9140625,
+      "model_loaded_after_last": true,
+      "block_gross_gpu_energy_j": 284734.844,
+      "block_baseline_adjusted_gpu_energy_j": 247525.85375406715,
+      "storage_memory_db_bytes": 667648,
+      "storage_raw_log_bytes": 3917452
+    },
+    "correctness_normalized_efficiency": {
+      "gross_gpu_j_per_correct_task": 569.469688,
+      "gross_gpu_j_note": null,
+      "cpu_s_per_correct_task": 0.62340625,
+      "cpu_s_note": null,
+      "tokens_per_correct_task": 2889.682,
+      "tokens_note": null
+    },
+    "acquisition_amortized_efficiency": {
+      "included": true,
+      "architecture_key": "b4_rag_guidance",
+      "acquisition_tokens": 87744,
+      "derivation_embedding_calls": 0,
+      "derivation_embedding_tokens": 0,
+      "acquisition_gross_gpu_j": 20970.931,
+      "cumulative_tokens": 1532585,
+      "cumulative_gross_gpu_j": 305705.77499999997,
+      "amortized_tokens_per_correct": 3065.17,
+      "amortized_gross_gpu_j_per_correct": 611.4115499999999,
+      "amortized_cpu_s_per_correct": 0.66125
+    }
+  },
+  "p8_e2_qwen3.5_9b_b5_structural": {
+    "run_dir": "C:\\Users\\Pro\\Desktop\\apiaslm-v1.1\\runs\\phase8_heldout\\e2_runs\\p8_e2_qwen3.5_9b_b5_structural",
+    "inference_origins": [
+      "real_ollama"
+    ],
+    "contains_mock_data": false,
+    "total_attempts": 600,
+    "completed_executions": 478,
+    "status_distribution": {
+      "failed_validation": 48,
+      "completed": 478,
+      "rejected_appropriately": 65,
+      "clarified": 9
+    },
+    "failure_distribution": {
+      "invalid_tool_args": 20,
+      "unsupported_operation": 60,
+      "type_mismatch": 10,
+      "column_not_found": 22,
+      "ambiguous_request": 10
+    },
+    "supported_tasks_n": 520,
+    "supported_tasks_correct": 455,
+    "supported_tasks_incorrect": 65,
+    "supported_task_success_rate": 0.875,
+    "appropriate_rejection_n": 60,
+    "appropriate_rejection_ok": 60,
+    "appropriate_clarification_n": 20,
+    "appropriate_clarification_ok": 9,
+    "false_rejection_count": 0,
+    "incorrect_clarification_count": 0,
+    "false_acceptance_count": 0,
+    "incompatible_reuse_count": 12,
+    "cache_hit_rate": 0.5366666666666666,
+    "skill_selection_rate": 0.6192307692307693,
+    "procedural_coverage_direct": 0.5961538461538461,
+    "conditional_skill_correctness": 0.9627329192546584,
+    "direct_execution_rate": 0.6192307692307693,
+    "slm_assisted_execution_rate": 0.0,
+    "fresh_planning_fallback_rate": 0.435,
+    "reliability": {
+      "invalid_request_acceptance": {
+        "numerator": 0,
+        "denominator": 0,
+        "rate": null,
+        "population": "invalid_requests"
+      },
+      "unsupported_request_acceptance": {
+        "numerator": 0,
+        "denominator": 60,
+        "rate": 0.0,
+        "population": "unsupported_requests"
+      },
+      "ambiguous_request_execution": {
+        "numerator": 0,
+        "denominator": 20,
+        "rate": 0.0,
+        "population": "ambiguous_requests"
+      },
+      "incompatible_selection": {
+        "numerator": 12,
+        "denominator": 520,
+        "rate": 0.023076923076923078,
+        "population": "supported_tasks"
+      },
+      "incompatible_execution": {
+        "numerator": 12,
+        "denominator": 520,
+        "rate": 0.023076923076923078,
+        "population": "supported_tasks"
+      },
+      "incorrect_procedural_output": {
+        "numerator": 65,
+        "denominator": 520,
+        "rate": 0.125,
+        "population": "supported_tasks"
+      },
+      "compatible_selection_rejected_pre_exec": {
+        "numerator": 0,
+        "denominator": 520,
+        "rate": 0.0,
+        "population": "supported_tasks"
+      },
+      "false_rejection": {
+        "numerator": 0,
+        "denominator": 520,
+        "rate": 0.0,
+        "population": "supported_tasks"
+      },
+      "appropriate_fallback": {
+        "numerator": 197,
+        "denominator": 261,
+        "rate": 0.7547892720306514,
+        "population": "fallback_attempts"
+      },
+      "successful_direct_execution": {
+        "numerator": 310,
+        "denominator": 520,
+        "rate": 0.5961538461538461,
+        "population": "supported_tasks"
+      },
+      "successful_slm_assisted_execution": {
+        "numerator": 0,
+        "denominator": 520,
+        "rate": 0.0,
+        "population": "supported_tasks"
+      }
+    },
+    "lifecycle": {
+      "total_attempts": 600,
+      "acquired_candidates_admitted": 0,
+      "acquired_candidates_duplicate": 0,
+      "acquired_candidates_rejected_verification": 0,
+      "acquired_candidates_rejected_synthesis": 0,
+      "reuse_events": 322,
+      "distinct_reused_skills": 29,
+      "reuse_counts_by_skill": {
+        "sk_csv_sort_top_k_7b9d7d80": 17,
+        "sk_csv_filter_sort_first_bda42c06": 13,
+        "sk_csv_sort_first_4fe62729": 25,
+        "sk_csv_sort_top_k_52365c54": 6,
+        "sk_csv_group_mapping_2478f10e": 9,
+        "sk_csv_filter_aggregate_600a63a6": 6,
+        "sk_csv_aggregate_f686bf19": 6,
+        "sk_csv_filter_aggregate_5f6d96bd": 10,
+        "sk_csv_sort_first_e6e7aad2": 21,
+        "sk_csv_aggregate_6d26f461": 26,
+        "sk_txt_search_ac40f69d": 13,
+        "sk_csv_filter_aggregate_a27d4e88": 15,
+        "sk_csv_group_mapping_39ecd770": 15,
+        "sk_csv_aggregate_313cb3d8": 18,
+        "sk_csv_filter_group_mapping_61bc6e28": 6,
+        "sk_csv_normalize_first_c997dc1e": 17,
+        "sk_json_extract_path_725aaae0": 14,
+        "sk_csv_aggregate_f7a908e2": 9,
+        "sk_csv_filter_normalize_first_ea245bfa": 16,
+        "sk_txt_extract_kv_504cc498": 10,
+        "sk_csv_filter_aggregate_76a86e5f": 6,
+        "sk_csv_filter_aggregate_3b725ca3": 9,
+        "sk_csv_aggregate_a426ff7e": 6,
+        "sk_txt_stats_a257c198": 5,
+        "sk_csv_filter_sort_first_575c9514": 8,
+        "sk_csv_filter_group_mapping_2441d921": 9,
+        "sk_txt_stats_e2eb763a": 2,
+        "sk_csv_aggregate_54f68040": 4,
+        "sk_csv_aggregate_b34a7840": 1
+      },
+      "direct_deterministic_executions": 322,
+      "slm_assisted_reuse_executions": 0,
+      "fresh_planning_fallbacks": 261,
+      "fresh_or_precheck_without_reuse": 17,
+      "attempt_partition_reconciled": true,
+      "supported_partition": {
+        "reuse_executed": 322,
+        "fresh_planning_fallback": 198,
+        "fresh_or_miss_or_precheck": 0,
+        "supported_total": 520
+      },
+      "db_total_skills": 39,
+      "db_unique_verified_skills": 39,
+      "db_rejected_skills": 0,
+      "db_quarantined_skills": 0,
+      "db_recorded_usage_events": 0,
+      "db_recorded_success_events": 0
+    },
+    "calls": {
+      "planning": 261,
+      "repair": 93,
+      "binding": 0,
+      "binding_repair": 0,
+      "embedding": 0,
+      "acquisition": 0,
+      "verification": 0,
+      "other": 0,
+      "total_generative_calls": 354,
+      "total_model_api_calls": 354
+    },
+    "tokens": {
+      "planning_input": 413116,
+      "planning_output": 38890,
+      "repair_input": 164269,
+      "repair_output": 11233,
+      "binding_input": 0,
+      "binding_output": 0,
+      "generative_input_total": 577385,
+      "generative_output_total": 50123,
+      "generative_combined_total": 627508,
+      "embedding_input_tokens": 0,
+      "embedding_tokens": 0,
+      "embedding_tokens_note": "zero_embedding_calls",
+      "input_total": 577385,
+      "output_total": 50123,
+      "combined_total": 627508
+    },
+    "latency_ms": {
+      "e2e": {
+        "n": 600,
+        "median": 370.4162499998347,
+        "p25": 356.3697499994305,
+        "p75": 3999.996024998836,
+        "p95": 5009.071209998183
+      },
+      "planning": {
+        "n": 261,
+        "median": 2697.132400000555,
+        "p25": 2176.64700000023,
+        "p75": 3795.1417000003858,
+        "p95": 4616.468899999745
+      },
+      "execution": {
+        "n": 478,
+        "median": 0.8234000015363563,
+        "p25": 0.6812750016251812,
+        "p75": 1.1328749978929409,
+        "p95": 3.0167449980581282
+      }
+    },
+    "throughput_correct_per_s": 0.3834808346205581,
+    "resources": {
+      "tracked_cpu_time_total_s": 125.484375,
+      "block_tracked_cpu_time_total_s": 332.09375,
+      "system_cpu_pct_avg": 23.302061979556694,
+      "system_cpu_pct_peak": 100.0,
+      "process_cpu_pct_avg_1core": 70.96055265385601,
+      "ram_baseline_mb": 14478.508815104167,
+      "ram_avg_mb": 14497.204580244112,
+      "ram_peak_sampled_max_mb": 15232.9609375,
+      "ram_incremental_peak_max_mb": 652.7421875,
+      "ram_available_min_mb": 244.59765625,
+      "swap_delta_total_mb": -946.17578125,
+      "gpu_util_pct_avg": 41.789135532335045,
+      "vram_avg_mb": 8161.209678083487,
+      "vram_peak_sampled_max_mb": 8324.8515625,
+      "model_loaded_after_last": true,
+      "block_gross_gpu_energy_j": 157754.496,
+      "block_baseline_adjusted_gpu_energy_j": 137089.03575271778,
+      "storage_memory_db_bytes": 696320,
+      "storage_raw_log_bytes": 4083091
+    },
+    "correctness_normalized_efficiency": {
+      "gross_gpu_j_per_correct_task": 346.713178021978,
+      "gross_gpu_j_note": null,
+      "cpu_s_per_correct_task": 0.2757898351648352,
+      "cpu_s_note": null,
+      "tokens_per_correct_task": 1379.1384615384616,
+      "tokens_note": null
+    },
+    "acquisition_amortized_efficiency": {
+      "included": true,
+      "architecture_key": "b5_structural",
+      "acquisition_tokens": 87744,
+      "derivation_embedding_calls": 0,
+      "derivation_embedding_tokens": 0,
+      "acquisition_gross_gpu_j": 20970.931,
+      "cumulative_tokens": 715252,
+      "cumulative_gross_gpu_j": 178725.42700000003,
+      "amortized_tokens_per_correct": 1571.9824175824176,
+      "amortized_gross_gpu_j_per_correct": 392.8031362637363,
+      "amortized_cpu_s_per_correct": 0.3173763736263736
+    }
+  }
+}

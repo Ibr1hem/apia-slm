@@ -1,0 +1,6 @@
+recurrence_pct,runs_per_arm,total_tasks_per_arm,b1_correct_sum,b6_correct_sum,b1_gen_tokens_sum,b6_gen_tokens_sum,b6_emb_tokens_sum,gen_token_savings,gen_token_breakeven_achieved,b1_gpu_energy_j_sum,b6_gpu_energy_j_sum,gpu_energy_savings_j,gpu_energy_breakeven_achieved,b6_reuse_events_sum,b6_admitted_sum,cpu_time_breakeven_status,latency_breakeven_status
+0,4,80,56,56,166542,146436,1044,20106,True,19191.983,16069.065,3122.918,True,12,36,aggregate_only_not_fabricated_per_round,aggregate_only_not_fabricated_per_round
+25,4,80,60,60,166872,133932,1220,32940,True,18935.915,14844.386,4091.529,True,20,40,aggregate_only_not_fabricated_per_round,aggregate_only_not_fabricated_per_round
+50,4,80,64,62,152609,115906,1580,36703,True,16537.194,12636.08,3901.114,True,22,50,aggregate_only_not_fabricated_per_round,aggregate_only_not_fabricated_per_round
+75,4,80,64,60,143264,113946,1624,29318,True,15402.261,11534.552,3867.709,True,18,54,aggregate_only_not_fabricated_per_round,aggregate_only_not_fabricated_per_round
+100,4,80,68,64,143392,91412,1732,51980,True,15006.864,9982.953,5023.911,True,32,44,aggregate_only_not_fabricated_per_round,aggregate_only_not_fabricated_per_round

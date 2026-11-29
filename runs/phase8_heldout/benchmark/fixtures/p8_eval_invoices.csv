@@ -1,0 +1,11 @@
+inv_id,dept,state,seats,total_usd
+INV1,sec,paid,9,275.0
+INV2,ml,paid,13,370.0
+INV3,ops,paid,17,465.0
+INV4,cloud,paid,21,560.0
+INV5,sec,disputed,25,655.0
+INV6,ml,paid,29,750.0
+INV7,ops,paid,33,845.0
+INV8,cloud,paid,37,940.0
+INV9,sec,paid,41,1035.0
+INV10,ml,disputed,45,1130.0

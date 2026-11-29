@@ -1,0 +1,11 @@
+{
+  "generated_utc": "2026-11-29T17:45:50.699804+00:00",
+  "os": "Windows-11-10.0.26200-SP0",
+  "python_version": "3.13.15 (tags/v3.13.15:4061bc4, Aug  5 2026, 13:05:39) [MSC v.1944 64 bit (AMD64)]",
+  "machine": "AMD64",
+  "processor": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+  "git_head": "e3085b27a8f735e45854295c62c68461c762250c",
+  "git_branch": "master",
+  "ollama_version": "Warning: could not connect to a running Ollama instance\nWarning: client version is 0.40.19",
+  "ollama_list": "UNAVAILABLE: Command '['ollama', 'list']' returned non-zero exit status 1."
+}

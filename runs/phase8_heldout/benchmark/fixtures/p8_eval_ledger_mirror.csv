@@ -1,0 +1,11 @@
+tx_id,branch,tier,state,units,amount_usd
+M1,west,silver,settled,9,374.1
+M2,south,gold,settled,14,482.9
+M3,east,silver,void,19,554.6
+M4,west,gold,settled,24,396.3
+M5,south,silver,settled,6,98.0
+M6,east,gold,void,11,338.5
+M7,west,silver,settled,16,288.7
+M8,south,gold,settled,21,106.3
+M9,east,silver,void,26,311.3
+M10,west,gold,settled,8,585.2

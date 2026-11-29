@@ -1,0 +1,40 @@
+{
+  "seed": 20261129,
+  "tier": "Tier_600",
+  "acquisition_count": 48,
+  "heldout_eval_count": 600,
+  "supported_count": 520,
+  "control_count": 80,
+  "integrity_passed": true,
+  "integrity_errors": [],
+  "template_cluster_count": 600,
+  "category_counts": {
+    "E": 100,
+    "D": 90,
+    "C": 100,
+    "G": 40,
+    "B": 110,
+    "A": 80,
+    "F": 80
+  },
+  "task_category_counts": {
+    "incompatible_trap": 100,
+    "novel_supported": 90,
+    "structural_variation": 40,
+    "edge_case": 40,
+    "paraphrase": 60,
+    "parameter_generalization": 110,
+    "exact_recurrence": 80,
+    "invalid_unsupported": 60,
+    "ambiguous_request": 20
+  },
+  "domain_counts": {
+    "text": 61,
+    "multistep": 90,
+    "tabular": 171,
+    "json": 82,
+    "numerical": 196
+  },
+  "acq_sha256": "14afdb601c15584c99a32ec7b5baeee54a6a5198ef374d25b025ce99ad5b2ced",
+  "eval_sha256": "14b3948fca522abf2ca51e6b3599cde4ed6cf7cedf247b202b12bba8546d90ef"
+}

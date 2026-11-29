@@ -1,0 +1,73 @@
+{
+  "seed": 20261129,
+  "tier": "Tier_600",
+  "acquisition_count": 48,
+  "heldout_eval_count": 600,
+  "supported_count": 520,
+  "control_count": 80,
+  "acq_sha256_raw_disk": "6d6d54439530be2f928990e735b066eed7b8dae086a4119fd6522f094e813577",
+  "acq_sha256_lf_text": "14afdb601c15584c99a32ec7b5baeee54a6a5198ef374d25b025ce99ad5b2ced",
+  "acq_sha256_manifest": "14afdb601c15584c99a32ec7b5baeee54a6a5198ef374d25b025ce99ad5b2ced",
+  "eval_sha256_raw_disk": "a623bff32e2e7d153a0786dae712781dbabfb9be7d90377ed308202ed9761d91",
+  "eval_sha256_lf_text": "14b3948fca522abf2ca51e6b3599cde4ed6cf7cedf247b202b12bba8546d90ef",
+  "eval_sha256_manifest": "14b3948fca522abf2ca51e6b3599cde4ed6cf7cedf247b202b12bba8546d90ef",
+  "checksum_match": true,
+  "checksum_note": "Manifest hashes were computed over LF-normalized UTF-8 strings prior to Windows CRLF write_text.",
+  "fixture_count": 16,
+  "acq_fixture_count": 5,
+  "eval_fixture_count": 11,
+  "acq_eval_fixture_overlap": [],
+  "fixture_checksums": {
+    "p8_acq_jobs.json": "72fd9bb5d9123a8584e0de7e7aa66d7528c5c6d9b7b6363ecbada1e870395365",
+    "p8_acq_ledger.csv": "5fd7c2dff7bdde4c94c06f341e802cdf8dbe5374f452252961097e4dde097157",
+    "p8_acq_nodes.csv": "daa3db413afe9229f4b151a63559b8aa39b32373f85a21565cfae751674e88f7",
+    "p8_acq_settings.md": "ace83b190da0887a0fb5d88598d2e80164fde35b689f8b98efad4e50690290dc",
+    "p8_acq_syslog.txt": "a87a71bb15e95b0ab2338cf3b3f15bc71795ca20d30f7a58365d0b1744be1b48",
+    "p8_eval_cargo.csv": "5403dd5b83c6a181b0966e5a50b31ddc72a11272df4c0ce91fe4a89a3625f5fd",
+    "p8_eval_climate.csv": "d765415f10fc8dec067429dedf6e1dc0ea2034bb247ead2e0b34b7cbf5f9c960",
+    "p8_eval_compute.csv": "ef5bbc6444abd37485ee3cb54c450565fe4774e50033014d44c95e92d0663b9b",
+    "p8_eval_daemon.log": "ed37f621dcb3bd5b39e2630b53f99d28841aa3f2865e18f1c2c30e89c4786350",
+    "p8_eval_invoices.csv": "ef08061524c5e500f3f082b0c4841dccd2c5fc1b10427e1a74b8a56c54f10911",
+    "p8_eval_jobs_mirror.json": "5c746aeade00cac130f7af4226cc9726c4b922dc5bf5d8d30facd17371d927c8",
+    "p8_eval_ledger_mirror.csv": "383d1752fe0a281335f94276cdbfc616ab16a9dfdb5326e23674375996e01b17",
+    "p8_eval_nodes_mirror.csv": "7003cec9810061abdca9fc00623cbb3ff9a595cfbf8263e06389b7ea8b99a99e",
+    "p8_eval_profile.md": "59a001037611a2a0375f3f0fc545f6737bcf5404e0f9bb1c6421a3ca26d81fdf",
+    "p8_eval_syslog_mirror.txt": "9182421c4007a3ad664323295a28e451898191b421b8d0fa1a7f66d04e48cb48",
+    "p8_eval_telemetry.json": "1e8666bd71093f6f7952e40629d0a3fda898b646353294839f022a8326cb55de"
+  },
+  "category_counts": {
+    "E": 100,
+    "D": 90,
+    "C": 100,
+    "G": 40,
+    "B": 110,
+    "A": 80,
+    "F": 80
+  },
+  "domain_counts": {
+    "text": 61,
+    "multistep": 90,
+    "tabular": 171,
+    "json": 82,
+    "numerical": 196
+  },
+  "control_task_family_counts": {
+    "unsupported_request": 30,
+    "invalid_request": 30,
+    "ambiguous_request": 20
+  },
+  "clustering_audit": {
+    "manifest_template_cluster_count": 600,
+    "unique_eval_template_ids": 600,
+    "template_id_is_unique_task_id": true,
+    "unique_base_template_stems_all_600": 142,
+    "unique_base_template_stems_supported_520": 127,
+    "unique_task_families_all_600": 25,
+    "unique_task_families_supported_520": 22,
+    "finding": "template_id has 600 unique values (1-to-1 with task_id) and is NOT a multi-task cluster; meaningful clustering units are task_family (21 supported / 25 total) and base_template_stem."
+  },
+  "online_feedback_isolation": {
+    "oracle_used_at_runtime": false,
+    "mechanism": "Offline ScoringJudge evaluates RAW_RUNS.jsonl post-hoc; ApiaProceduralEngine receives only TaskRequest(prompt, artifact_path) and runtime postconditions."
+  }
+}

@@ -1,0 +1,7 @@
+INFO: mirror start
+WARN: mirror skew
+warn: mirror retry
+ERROR: mirror timeout
+ALERT: mirror full
+INFO: mirror ok
+WARN: mirror lag

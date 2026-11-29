@@ -1,0 +1,10 @@
+tx_id,branch,tier,state,units,amount_usd
+TX1,west,silver,settled,5,64.6
+TX2,south,gold,settled,8,330.5
+TX3,east,silver,settled,11,119.4
+TX4,west,gold,void,14,449.4
+TX5,south,silver,settled,17,216.9
+TX6,east,gold,settled,20,349.9
+TX7,west,silver,settled,4,395.3
+TX8,south,gold,void,7,134.7
+TX9,east,silver,settled,10,65.9
