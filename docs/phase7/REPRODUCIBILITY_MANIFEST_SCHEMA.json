@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "APIA-SLM Phase 7 Reproducibility Manifest Schema",
+  "type": "object",
+  "required": [
+    "run_id",
+    "experiment_id",
+    "mode",
+    "regime",
+    "model_tag",
+    "model_digest",
+    "source_revision",
+    "source_revision_full",
+    "git_dirty",
+    "config_checksum",
+    "benchmark_checksum",
+    "scheduled_attempts",
+    "completed_attempts",
+    "status"
+  ],
+  "properties": {
+    "run_id": {"type": "string"},
+    "experiment_id": {"type": "string"},
+    "mode": {"type": "string"},
+    "regime": {"type": "string"},
+    "model_tag": {"type": "string"},
+    "model_digest": {"type": ["string", "null"]},
+    "embedding_model_tag": {"type": ["string", "null"]},
+    "embedding_model_digest": {"type": ["string", "null"]},
+    "source_revision": {"type": "string"},
+    "source_revision_full": {"type": "string"},
+    "git_dirty": {"type": "boolean"},
+    "config_checksum": {"type": "string"},
+    "benchmark_checksum": {"type": "string"},
+    "frozen_snapshot_sha256": {"type": ["string", "null"]},
+    "scheduled_attempts": {"type": "integer"},
+    "completed_attempts": {"type": "integer"},
+    "status": {"type": "string"}
+  }
+}

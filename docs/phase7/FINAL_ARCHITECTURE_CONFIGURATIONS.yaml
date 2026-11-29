@@ -1,0 +1,85 @@
+schema_version: "1.0"
+phase: "phase7_frozen_candidates"
+models:
+  language_models:
+    - "lfm3:1.7b-q4_K_M"
+    - "qwen3.5:2b-q4_K_M"
+    - "granite4.2:3b-q4_K_M"
+    - "qwen3.5:4b-q4_K_M"
+    - "qwen3.5:9b-q4_K_M"
+  embedding_model: "embeddinggemma-2:270m"
+  ollama_version: "0.40.19"
+inference_defaults:
+  num_ctx: 4096
+  think: false
+  seed: 42
+  max_plan_steps: 12
+  max_repairs: 1
+  task_timeout_s: 60.0
+  keep_alive: "15m"
+common_full_architecture:
+  mode: "b6_apia_slm"
+  binding_mode: "hybrid"
+  semantic_threshold: 0.70
+  max_retrieval_candidates: 3
+  allow_fallback_on_reuse_failure: true
+  enable_exact_lookup: true
+  enable_semantic_retrieval: true
+  enable_parameter_generalization: true
+  enable_operational_compatibility: true
+  enable_acquisition_verification: true
+secondary_binding_configurations:
+  b6_deterministic:
+    mode: "b6_apia_slm"
+    binding_mode: "deterministic"
+    semantic_threshold: 0.70
+    note: "Predefined secondary; development evidence indicates deterministic binding avoids binding degradation on lfm3:1.7b-q4_K_M."
+  b6_slm_assisted:
+    mode: "b6_apia_slm"
+    binding_mode: "slm_assisted"
+    semantic_threshold: 0.70
+competing_baselines:
+  b0_deterministic:
+    mode: "b0_deterministic"
+    regime: "none"
+    unload_models_before_b0: true
+    router_revision: "phase5_frozen_b0"
+  b1_fresh:
+    mode: "b1_fresh"
+    regime: "none"
+  b2_exact_fallback:
+    mode: "b2_exact_fallback"
+    regime: "frozen_memory"
+    canonicalize_artifact_filename: true
+  b2_exact_strict:
+    mode: "b2_exact_strict"
+    regime: "frozen_memory"
+    canonicalize_artifact_filename: true
+    role: "diagnostic"
+  b3_semantic_fallback:
+    mode: "b3_semantic_fallback"
+    regime: "frozen_memory"
+    semantic_threshold: 0.85
+  b4_rag_guidance:
+    mode: "b4_rag_guidance"
+    regime: "frozen_memory"
+    semantic_threshold: 0.50
+    rag_context_budget_chars: 3200
+  b5_structural:
+    mode: "b5_structural"
+    regime: "frozen_memory"
+    binding_mode: "deterministic"
+    enable_semantic_retrieval: false
+shared_memory_policy:
+  source_model: "qwen3.5:4b-q4_K_M"
+  skill_bank_origin: "shared_reference"
+  consumers:
+    - "lfm3:1.7b-q4_K_M"
+    - "qwen3.5:2b-q4_K_M"
+    - "granite4.2:3b-q4_K_M"
+monitoring_protocol:
+  sampling_interval_ms: 100
+  post_block_cooldown_s: 2.0
+  idle_stabilization_max_wait_s: 12.0
+  low_disk_warn_gb: 8.0
+  low_disk_abort_gb: 6.0

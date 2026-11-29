@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this software or experimental evidence, please cite the accompanying study."
+title: "APIA-SLM: Procedural Memory in Small Language Models — Experimental Framework and Reproducibility Package"
+type: software
+version: "1.0.0"
+date-released: "2026-11-30"
+repository-code: "https://github.com/Ibr1hem/apia-slm"
+license: MIT
+authors:
+  - family-names: Jasim
+    given-names: Ibrahim Qusay
+    affiliation: "Department of Automation and Artificial Intelligence Engineering, College of Information Engineering, Al-Nahrain University, Baghdad, Iraq"
+  - family-names: Kadhim
+    given-names: Masara Saad
+    affiliation: "Department of Automation and Artificial Intelligence Engineering, College of Information Engineering, Al-Nahrain University, Baghdad, Iraq"
+keywords:
+  - small language models
+  - procedural memory
+  - skill reuse
+  - empirical evaluation
+  - computational efficiency
+  - reproducibility
+preferred-citation:
+  type: unpublished
+  title: "Procedural Memory in Small Language Models: An Empirical Study of Reuse, Accuracy, and Computational Trade-offs"
+  authors:
+    - family-names: Jasim
+      given-names: Ibrahim Qusay
+    - family-names: Kadhim
+      given-names: Masara Saad
+  notes: "Manuscript forthcoming (unpublished / pre-arXiv at release v1.0.0)."

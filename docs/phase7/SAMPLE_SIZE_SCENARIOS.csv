@@ -1,0 +1,6 @@
+source_model,pilot_discordant_rate,pilot_diff_b6_minus_b1,cluster_deff,margin,alpha_one_sided,power,required_n_unadjusted,required_n_cluster_adjusted,tier600_supported_n,power_status_at_520
+lfm3_1.7b,0.0192,+0.0192,1.27,0.03,0.025,0.80,175,221,520,well_powered_confirmatory
+qwen3.5_2b,0.0096,+0.0096,1.00,0.03,0.025,0.80,175,175,520,well_powered_confirmatory
+granite4.2_3b,0.1442,+0.1058,2.33,0.03,0.025,0.80,1258,2935,520,underpowered_exploratory
+qwen3.5_4b,0.0192,0.0000,1.09,0.03,0.025,0.80,175,191,520,well_powered_confirmatory
+qwen3.5_9b,0.0577,+0.0385,2.87,0.03,0.025,0.80,504,1442,520,unadjusted_marginal_cluster_underpowered

@@ -1,0 +1,2 @@
+scenario,tier,eval_tasks,acq_tasks,total_scheduled_attempts,energy_blocks,expected_wall_hours,conservative_wall_hours,est_disk_mb,free_disk_gb
+Expected_Phase6_Calibrated,Tier_600,600,48,21636,191,11.2,14.8,340,20.77

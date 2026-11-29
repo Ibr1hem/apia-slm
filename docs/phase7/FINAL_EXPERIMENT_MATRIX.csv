@@ -1,0 +1,9 @@
+group,experiment_id,models,baselines,unique_tasks,acq_attempts,eval_attempts,reps,warmups,energy_blocks,total_scheduled_attempts,notes
+E1,e1_native_5model,"lfm3:1.7b;qwen3.5:2b;granite4.2:3b;qwen3.5:4b;qwen3.5:9b","B1_FRESH;B6_HYBRID",600,240,6000,1,10,50,6250,5 models x 48 acq + 5 models x 2 baselines x 600 eval (5 blocks of 120/run)
+E2,e2_broader_3model,"qwen3.5:2b;qwen3.5:4b;qwen3.5:9b","B0(once);B2_FALLBACK;B3_FALLBACK;B4_RAG;B5_STRUCTURAL;B2_STRICT(diag)",600,0,7800,1,12,65,7812,B0 run once (600) + 3 models x 4 baselines x 600 (reuses E1 B1/B6 + acq)
+E3,e3_shared_memory,"lfm3:1.7b;qwen3.5:2b;granite4.2:3b","B6_DET;B6_SLM;B6_HYBRID",600,0,5400,1,9,45,5409,Shared Qwen 4B bank (reuses E1 native B1/B6)
+E4,e4_resource_eval,"all_e1_e2_e3","all",600,0,0,1,0,0,0,Co-collected 100ms CPU/RAM/VRAM/GPU energy telemetry across E1-E3
+E5,e5_online_recurrence,"qwen3.5:4b","B1_FRESH;B6_HYBRID",100,0,1000,2,2,20,1002,5 recurrence levels (0/25/50/75/100%) x 20 tasks x 2 reps x 2 baselines x 2 orderings
+E6,e6_controlled_ablations,"qwen3.5:4b","B6_HYBRID + 6 single-component switches",120,0,840,1,7,7,847,Matched 120-task representative subset x 7 variants
+E7,e7_cpu_only,"lfm3:1.7b;qwen3.5:2b","B1_FRESH;B6_HYBRID",30,0,120,1,4,4,124,num_gpu=0 verified CPU placement (30-task subset x 2 models x 2 baselines)
+E8,e8_scalability_pollution,"qwen3.5:4b","HierarchicalRetriever + SkillVerifier",48,0,192,1,0,0,192,4 bank sizes (25/75/175/375) x 48 probes + isolated pollution/quarantine tests
