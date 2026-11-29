@@ -1,0 +1,37 @@
+# Virtual environments & Python caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.hypothesis/
+dist/
+build/
+
+# Historical reference materials (preserved read-only on disk, excluded from new repo commits)
+draft-paper/
+paper-template/
+technical-architicture/
+figures/
+results/
+
+# Local experimental outputs, databases, and large generated artifacts
+runs/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.db
+*.jsonl
+*.log
+
+# Model blobs / sensitive / OS junk
+*.gguf
+*.bin
+.env
+.env.*
+Thumbs.db
+desktop.ini
+.DS_Store

@@ -1,0 +1,24 @@
+experiment_id: qualification_v1
+description: Development-only structured planning qualification across approved SLMs.
+mode: b1_fresh
+regime: none
+inference_origin: real_ollama
+model_tag: granite4.2:3b-q4_K_M
+partition: qualification
+repetitions: 1
+seed: 42
+shuffle_tasks: false
+counterbalance_blocks: false
+block_size: 20
+max_plan_steps: 12
+max_repairs: 1
+num_ctx: 4096
+think: false
+keep_alive: 15m
+task_timeout_s: 90.0
+sampling_interval_ms: 100
+enable_resource_monitoring: true
+low_disk_warn_gb: 8.0
+low_disk_abort_gb: 6.0
+benchmark_path: runs/qualification_benchmark/qualification_120.jsonl
+output_dir: runs
