@@ -22,6 +22,7 @@ results/
 runs/*
 !runs/phase8_heldout/
 !runs/phase9_package/
+!runs/phase9_package/figures/
 !runs/phase8_heldout/benchmark/*.jsonl
 *.sqlite
 *.sqlite-wal
