@@ -1,0 +1,55 @@
+name: Offline Validation CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.13
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Install dependencies (no model weights or GPU)
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e ".[analysis,dev]"
+
+      - name: Lint with ruff
+        run: ruff check .
+
+      - name: Run offline unit and Phase 9 integrity tests
+        run: pytest -q -k "not test_phase9_deliverables_and_checksums" && pytest -q tests/test_phase9_package.py
+
+      - name: Verify Phase 9 SHA-256 checksums
+        run: |
+          python -c "
+          import hashlib, pathlib
+          root = pathlib.Path('runs/phase9_package')
+          lines = [l.strip().split('  ', 1) for l in (root / 'CHECKSUMS.sha256').read_text(encoding='utf-8').splitlines() if l.strip()]
+          for h, p in lines:
+              assert hashlib.sha256((root / p).read_bytes()).hexdigest() == h, f'Mismatch: {p}'
+          print('Verified checksums:', len(lines))
+          "
+
+      - name: Validate CITATION.cff syntax
+        run: |
+          python -c "
+          import yaml, pathlib
+          data = yaml.safe_load(pathlib.Path('CITATION.cff').read_text(encoding='utf-8'))
+          assert data['cff-version'] == '1.2.0'
+          assert len(data['authors']) == 2
+          print('CITATION.cff valid:', data['title'])
+          "
