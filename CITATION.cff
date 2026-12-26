@@ -21,11 +21,15 @@ keywords:
   - computational efficiency
   - reproducibility
 preferred-citation:
-  type: unpublished
+  type: article
   title: "Procedural Memory in Small Language Models: An Empirical Study of Reuse, Accuracy, and Computational Trade-offs"
   authors:
     - family-names: Jasim
       given-names: Ibrahim Qusay
     - family-names: Kadhim
       given-names: Masara Saad
-  notes: "Manuscript forthcoming (unpublished / pre-arXiv at release v1.0.0)."
+  journal: "Research Square"
+  year: 2026
+  doi: "10.21203/rs.3.rs-11919962/v1"
+  url: "https://www.researchsquare.com/article/rs-11919962/v1"
+  notes: "Preprint, version 1. Not peer-reviewed."
