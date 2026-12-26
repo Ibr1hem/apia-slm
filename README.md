@@ -6,11 +6,43 @@
 
 ---
 
-## Overview
+**Can a small AI model on your own computer do better by reusing steps that worked before, instead of planning every task from scratch?**
 
-**APIA-SLM** is the experimental software framework used to conduct an empirical comparative study of procedural memory, cross-model skill reuse, execution correctness, reliability, and computational resource trade-offs in locally deployed small language model (SLM) systems.
+This is the experiment software, benchmark and results behind our preprint, [*Procedural Memory in Small Language Models*](https://www.researchsquare.com/article/rs-11919962/v1) (Research Square, 2026). The preprint has not been peer-reviewed.
 
-The repository accompanies the forthcoming manuscript *"Procedural Memory in Small Language Models: An Empirical Study of Reuse, Accuracy, and Computational Trade-offs"* and provides the frozen benchmark datasets, execution configs, statistical validation suite, figure-generation scripts, and audited Phase 8–9 results.
+## In short
+
+We ran five local models (about 1.7 to 9 billion parameters) on 600 tasks involving files, tables, JSON, text and numbers. We compared planning every task from scratch with reusing saved, verified procedures.
+
+| Model | Planning from scratch | Reusing procedures | Change |
+|---|---:|---:|---:|
+| `lfm3:1.7b` | 2.12% | 10.58% | +8.46 pp |
+| `qwen3.5:2b` | 24.62% | 30.19% | +5.58 pp |
+| `granite4.2:3b` | 17.31% | 26.92% | +9.62 pp |
+| `qwen3.5:4b` | 78.08% | 78.46% | +0.38 pp |
+| `qwen3.5:9b` | 88.08% | 86.92% | −1.15 pp |
+
+*Correct answers on the 520 supported tasks. The other 80 are control tasks.*
+
+- **The three smaller models improved the most.** The two larger ones were already accurate and changed little.
+- **Reuse saved work.** The models generated 9.4–45.0% fewer tokens.
+- **It isn't always the best option.** Some simpler methods were more accurate for some models. See the [full results](#results-summary) and limits below.
+
+## Try it
+
+You need Python 3.11 or newer. No AI model or GPU is required to check the results.
+
+```bash
+git clone https://github.com/Ibr1hem/apia-slm.git
+cd apia-slm
+python3 -m venv .venv
+source .venv/bin/activate        # Windows: .venv\Scripts\activate
+pip install -e ".[analysis,dev]"
+pytest -q                                      # tests and result checks
+python -m analysis.phase9.generate_figures     # redraw the figures
+```
+
+The rest of this page is the technical reference.
 
 ## Research Scope
 
@@ -62,27 +94,10 @@ All experiments ran under **Ollama `0.40.19`** (`num_ctx=4096`, `temperature=0`,
 - **Recorded Attempts:** `24,560` evaluation attempts across `89` run manifests (`E1`–`E3`, `E5`–`E7`) + `240` acquisition attempts + `195` `E8` diagnostic probes = **`24,995` total recorded attempts**
 - **Statistical Note:** `24,995` is the total execution attempt count across repeated/comparative conditions on the `600` held-out tasks—not `24,995` independent observations.
 
-## Installation
+## Running the Models
 
-Requires Python `>= 3.11` (tested on Python `3.13.15`). For Level C live inference reproduction, Ollama `0.40.19` and an NVIDIA GPU (`16 GiB` VRAM tested) are required; Levels A and B run offline on CPU.
+Running the experiments again needs Ollama `0.40.19` and an NVIDIA GPU (tested with `16 GiB` VRAM and Python `3.13.15`). With Ollama running:
 
-```bash
-git clone https://github.com/Ibr1hem/apia-slm.git
-cd apia-slm
-python -m venv .venv
-# Windows: .venv\Scripts\activate  |  Linux/macOS: source .venv/bin/activate
-pip install -e ".[analysis,dev]"
-```
-
-## Quick Start
-
-**Offline (no Ollama required):**
-```bash
-pytest -q
-python -m analysis.phase9.generate_figures
-```
-
-**With local Ollama (`0.40.19`):**
 ```bash
 apia env
 apia preflight
@@ -109,7 +124,9 @@ See [REPRODUCIBILITY.md](REPRODUCIBILITY.md) for full Level A (evidence & checks
 
 ## Citation
 
-See [CITATION.cff](CITATION.cff). The accompanying manuscript is currently **forthcoming / unpublished** (no arXiv ID or DOI has been assigned at release `v1.0.0`).
+> I. Q. Jasim and M. S. Kadhim, "Procedural Memory in Small Language Models: An Empirical Study of Reuse, Accuracy, and Computational Trade-offs," preprint, Research Square, 2026. doi: [10.21203/rs.3.rs-11919962/v1](https://doi.org/10.21203/rs.3.rs-11919962/v1)
+
+See [CITATION.cff](CITATION.cff) for a machine-readable version.
 
 ## Authors and Affiliation
 
